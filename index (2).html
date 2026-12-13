@@ -1,0 +1,2105 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Địa Lí 10 - Lộ Trình Ôn Tập Cuối Kì 1 (2026-2027)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        earth: {
+                            dark: '#070D19',
+                            card: '#0F172A',
+                            emerald: '#10B981',
+                            ocean: '#0EA5E9',
+                            amber: '#F59E0B',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #070D19;
+            color: #F1F5F9;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(16, 185, 129, 0.12) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(14, 165, 233, 0.14) 0px, transparent 50%),
+                radial-gradient(at 50% 100%, rgba(245, 158, 11, 0.08) 0px, transparent 50%);
+            background-attachment: fixed;
+        }
+        .light body {
+            background-color: #F8FAFC;
+            color: #0F172A;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(16, 185, 129, 0.08) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(14, 165, 233, 0.1) 0px, transparent 50%);
+        }
+        /* Glassmorphism */
+        .glass {
+            background: rgba(15, 23, 42, 0.72);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .light .glass {
+            background: rgba(255, 255, 255, 0.88);
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.06);
+        }
+        /* 3D Flashcard Flip */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .preserve-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(15, 23, 42, 0.4);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(14, 165, 233, 0.4);
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(16, 185, 129, 0.6);
+        }
+        /* Cloze / Keyword Blur for Essay Active Recall */
+        .cloze-word {
+            transition: all 0.25s ease;
+            border-radius: 0.375rem;
+            padding: 0 0.35rem;
+            font-weight: 600;
+        }
+        .cloze-hidden .cloze-word {
+            background-color: rgba(245, 158, 11, 0.25);
+            color: transparent;
+            text-shadow: 0 0 8px rgba(245, 158, 11, 0.7);
+            user-select: none;
+            cursor: pointer;
+            border: 1px dashed rgba(245, 158, 11, 0.6);
+        }
+        .cloze-hidden .cloze-word:hover, .cloze-word.revealed {
+            background-color: rgba(16, 185, 129, 0.2);
+            color: #34D399;
+            text-shadow: none;
+            border: 1px solid rgba(16, 185, 129, 0.4);
+        }
+        .light .cloze-hidden .cloze-word:hover, .light .cloze-word.revealed {
+            color: #059669;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+
+    <!-- Top Navigation & Global Progress -->
+    <header class="sticky top-0 z-40 glass border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-center justify-between py-3 gap-3">
+                <!-- Brand -->
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 via-sky-500 to-amber-500 flex items-center justify-center text-white shadow-lg shadow-sky-500/20">
+                        <i class="fa-solid fa-earth-asia text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-display font-extrabold text-sm sm:text-lg tracking-tight bg-gradient-to-r from-emerald-400 via-sky-400 to-amber-300 bg-clip-text text-transparent">
+                            ĐỊA LÍ 10 - CHINH PHỤC CUỐI KÌ 1 (2026-2027)
+                        </h1>
+                        <p class="text-xs text-slate-400">Lộ trình thông minh • Hiểu bản chất • Đủ 45 câu đề cương</p>
+                    </div>
+                </div>
+
+                <!-- Overall Progress Bar -->
+                <div class="flex-1 max-w-md mx-2 hidden md:block">
+                    <div class="flex justify-between text-xs mb-1">
+                        <span class="text-slate-400 font-medium">Tiến độ tổng thể</span>
+                        <span id="global-progress-text" class="font-bold text-emerald-400">0%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-slate-800/90 rounded-full overflow-hidden p-0.5 border border-slate-700/60">
+                        <div id="global-progress-bar" class="h-full bg-gradient-to-r from-emerald-500 via-sky-500 to-amber-400 rounded-full transition-all duration-500" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <!-- Theme & Sync Actions -->
+                <div class="flex items-center gap-2">
+                    <button onclick="toggleTheme()" title="Chuyển giao diện Sáng/Tối" class="p-2.5 rounded-xl bg-slate-800/70 hover:bg-slate-700/80 text-amber-400 border border-slate-700/60 transition">
+                        <i id="theme-icon" class="fa-solid fa-sun"></i>
+                    </button>
+                    <button onclick="openSyncModal()" class="px-3.5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-500/20 to-sky-500/20 hover:from-emerald-500/30 hover:to-sky-500/30 text-emerald-300 border border-emerald-500/40 text-xs font-bold flex items-center gap-2 shadow-lg shadow-emerald-500/10 transition">
+                        <i class="fa-solid fa-file-export"></i>
+                        <span>Đồng bộ tiến trình (JSON)</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Progress Bar -->
+            <div class="md:hidden pb-2.5">
+                <div class="flex justify-between text-xs mb-1">
+                    <span class="text-slate-400">Tiến độ tổng thể</span>
+                    <span id="mobile-progress-text" class="font-bold text-emerald-400">0%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+                    <div id="mobile-progress-bar" class="h-full bg-gradient-to-r from-emerald-500 to-sky-500 transition-all duration-500" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <!-- 4 Main Navigation Tabs -->
+            <nav class="flex overflow-x-auto gap-1.5 pb-2.5 no-scrollbar">
+                <button onclick="switchTab('roadmap')" id="tab-roadmap" class="nav-tab active flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-gradient-to-r from-emerald-500 to-sky-600 text-white shadow-md shadow-sky-500/20">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <span>1. Lộ Trình 5 Chặng</span>
+                </button>
+                <button onclick="switchTab('quiz')" id="tab-quiz" class="nav-tab flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all text-slate-300 hover:bg-slate-800/60">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>2. Kho Trắc Nghiệm (34 Câu)</span>
+                </button>
+                <button onclick="switchTab('calc')" id="tab-calc" class="nav-tab flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all text-slate-300 hover:bg-slate-800/60">
+                    <i class="fa-solid fa-calculator"></i>
+                    <span>3. Phòng Luyện Tính Toán (7 Câu)</span>
+                </button>
+                <button onclick="switchTab('essay')" id="tab-essay" class="nav-tab flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all text-slate-300 hover:bg-slate-800/60">
+                    <i class="fa-solid fa-brain"></i>
+                    <span>4. Cẩm Nang Tự Luận (4 Câu)</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="glass px-4 py-3 rounded-2xl border border-emerald-500/40 shadow-xl flex items-center gap-3">
+            <div class="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <p id="toast-msg" class="text-sm font-medium"></p>
+        </div>
+    </div>
+
+    <!-- JSON Sync Modal (Export / Import / Reset) -->
+    <div id="sync-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm animate-fade-in">
+        <div class="glass w-full max-w-2xl rounded-3xl border border-sky-500/30 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+            <!-- Modal Header -->
+            <div class="px-6 py-4 border-b border-slate-800 flex items-center justify-between bg-slate-900/50">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+                        <i class="fa-solid fa-code-branch text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-display font-extrabold text-base sm:text-lg">Đồng Bộ Tiến Trình Học Tập (JSON)</h3>
+                        <p id="sync-last-updated" class="text-xs text-slate-400">Cập nhật gần nhất: Chưa có dữ liệu</p>
+                    </div>
+                </div>
+                <button onclick="closeSyncModal()" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-6 overflow-y-auto space-y-6">
+                <!-- Current Summary Stats -->
+                <div class="grid grid-cols-3 gap-3">
+                    <div class="p-3 rounded-2xl bg-slate-900/80 border border-slate-800 text-center">
+                        <div id="sync-stat-stages" class="text-lg font-display font-extrabold text-emerald-400">0/5</div>
+                        <div class="text-[11px] text-slate-400">Chặng hoàn thành</div>
+                    </div>
+                    <div class="p-3 rounded-2xl bg-slate-900/80 border border-slate-800 text-center">
+                        <div id="sync-stat-quiz" class="text-lg font-display font-extrabold text-sky-400">0/34</div>
+                        <div class="text-[11px] text-slate-400">Trắc nghiệm đúng</div>
+                    </div>
+                    <div class="p-3 rounded-2xl bg-slate-900/80 border border-slate-800 text-center">
+                        <div id="sync-stat-calc" class="text-lg font-display font-extrabold text-amber-400">0/7</div>
+                        <div class="text-[11px] text-slate-400">Tính toán đúng</div>
+                    </div>
+                </div>
+
+                <!-- 1. Export Section -->
+                <div class="p-4 rounded-2xl bg-emerald-500/5 border border-emerald-500/25 space-y-3">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-emerald-400 flex items-center gap-2">
+                        <i class="fa-solid fa-download"></i> 1. Xuất dữ liệu tiến trình (Export)
+                    </h4>
+                    <p class="text-xs text-slate-400">Tải file <code>.json</code> về máy hoặc sao chép mã JSON để chuyển tiến trình sang thiết bị khác.</p>
+                    <div class="flex flex-wrap gap-2.5">
+                        <button onclick="exportProgressFile()" class="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs flex items-center gap-2 shadow-lg shadow-emerald-500/20 transition">
+                            <i class="fa-solid fa-file-arrow-down"></i>
+                            <span>Tải xuống file .JSON</span>
+                        </button>
+                        <button onclick="copyJsonToClipboard()" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-sky-300 border border-sky-500/30 font-bold text-xs flex items-center gap-2 transition">
+                            <i class="fa-regular fa-copy"></i>
+                            <span>Sao chép mã JSON</span>
+                        </button>
+                    </div>
+                    <div>
+                        <label class="text-[11px] text-slate-400 block mb-1">Xem trước mã JSON hiện tại:</label>
+                        <textarea id="export-json-preview" readonly rows="3" class="w-full p-2.5 rounded-xl bg-slate-950/90 border border-slate-800 text-[11px] font-mono text-emerald-300 focus:outline-none"></textarea>
+                    </div>
+                </div>
+
+                <!-- 2. Import Section -->
+                <div class="p-4 rounded-2xl bg-sky-500/5 border border-sky-500/25 space-y-3">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-sky-400 flex items-center gap-2">
+                        <i class="fa-solid fa-upload"></i> 2. Nhập dữ liệu tiến trình (Import)
+                    </h4>
+                    <div class="flex flex-wrap items-center gap-2.5">
+                        <label class="px-4 py-2.5 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-500/40 font-bold text-xs flex items-center gap-2 cursor-pointer transition">
+                            <i class="fa-solid fa-folder-open"></i>
+                            <span>Chọn tệp .JSON từ máy</span>
+                            <input type="file" id="import-file-input" accept=".json,application/json" onchange="handleImportFile(event)" class="hidden">
+                        </label>
+                        <span class="text-xs text-slate-500">hoặc dán mã JSON vào ô dưới đây:</span>
+                    </div>
+                    <textarea id="import-json-input" rows="3" placeholder='Dán chuỗi JSON tiến trình vào đây...' class="w-full p-2.5 rounded-xl bg-slate-950/90 border border-slate-700 text-xs font-mono text-slate-200 focus:outline-none focus:border-sky-400"></textarea>
+                    <div id="import-status-msg" class="text-xs hidden"></div>
+                    <button onclick="importFromTextarea()" class="px-4 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-xs flex items-center gap-2 shadow-lg shadow-sky-500/20 transition">
+                        <i class="fa-solid fa-rotate"></i>
+                        <span>Khôi phục tiến trình từ mã JSON</span>
+                    </button>
+                </div>
+
+                <!-- 3. Reset Section -->
+                <div class="p-4 rounded-2xl bg-rose-500/5 border border-rose-500/25 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-rose-400 flex items-center gap-1.5">
+                            <i class="fa-solid fa-trash-can"></i> Đặt lại toàn bộ tiến trình
+                        </h4>
+                        <p class="text-xs text-slate-400 mt-0.5">Xóa sạch lịch sử 5 chặng, trắc nghiệm và tính toán để ôn lại từ đầu.</p>
+                    </div>
+                    <div id="reset-confirm-box" class="flex items-center gap-2 shrink-0">
+                        <button onclick="askResetConfirm()" id="btn-ask-reset" class="px-4 py-2 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 text-rose-400 border border-rose-500/30 text-xs font-bold transition">
+                            Xóa dữ liệu
+                        </button>
+                        <div id="reset-confirm-actions" class="hidden items-center gap-2">
+                            <button onclick="confirmFullReset()" class="px-3 py-2 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs font-bold transition">
+                                Xác nhận xóa!
+                            </button>
+                            <button onclick="cancelResetConfirm()" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold transition">
+                                Hủy
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+        <!-- =========================================================
+             SECTION 1: LỘ TRÌNH ÔN TẬP THÔNG MINH (5 CHẶNG)
+             ========================================================= -->
+        <section id="section-roadmap" class="tab-content animate-fade-in">
+            <!-- Hero Banner -->
+            <div class="glass rounded-3xl p-6 sm:p-8 mb-8 relative overflow-hidden border border-sky-500/20">
+                <div class="absolute -right-16 -top-16 w-64 h-64 bg-sky-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -left-16 -bottom-16 w-64 h-64 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-500/15 text-amber-400 border border-amber-500/30 mb-3">
+                            <i class="fa-solid fa-compass"></i> PHƯƠNG PHÁP HIỂU BẢN CHẤT • CHỐNG HỌC VẸT
+                        </span>
+                        <h2 class="font-display text-2xl sm:text-3xl font-extrabold mb-2">
+                            Bản Đồ Chinh Phục 5 Chuyên Đề Trọng Tâm
+                        </h2>
+                        <p class="text-slate-400 text-sm sm:text-base max-w-2xl">
+                            Bấm vào từng chặng để lật 4 thẻ kiến thức 3D, xem mẹo tránh bẫy đề thi và đánh dấu hoàn thành từng chặng!
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-3">
+                        <div class="px-4 py-3 rounded-2xl bg-slate-900/70 border border-slate-700/70 text-center min-w-[95px]">
+                            <div class="text-2xl font-display font-extrabold text-emerald-400">5</div>
+                            <div class="text-xs text-slate-400">Bài trọng tâm</div>
+                        </div>
+                        <div class="px-4 py-3 rounded-2xl bg-slate-900/70 border border-slate-700/70 text-center min-w-[95px]">
+                            <div class="text-2xl font-display font-extrabold text-sky-400">34</div>
+                            <div class="text-xs text-slate-400">Câu trắc nghiệm</div>
+                        </div>
+                        <div class="px-4 py-3 rounded-2xl bg-slate-900/70 border border-slate-700/70 text-center min-w-[95px]">
+                            <div class="text-2xl font-display font-extrabold text-amber-400">11</div>
+                            <div class="text-xs text-slate-400">Tính toán & Tự luận</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Stage Selector Pills -->
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 mb-8" id="stage-selector-grid">
+                <!-- Populated by JS -->
+            </div>
+
+            <!-- Active Stage Detail View -->
+            <div id="stage-detail-container" class="glass rounded-3xl p-5 sm:p-8 border border-slate-700/60">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECTION 2: KHO TRẮC NGHIỆM TƯƠNG TÁC (30 MCQ + 4 ĐÚNG/SAI)
+             ========================================================= -->
+        <section id="section-quiz" class="tab-content hidden animate-fade-in">
+            <!-- Quiz Control Dashboard -->
+            <div class="glass rounded-3xl p-5 sm:p-6 mb-6 border border-sky-500/20">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                    <div>
+                        <h2 class="font-display text-xl sm:text-2xl font-extrabold flex items-center gap-2.5">
+                            <span class="w-9 h-9 rounded-xl bg-sky-500/20 text-sky-400 flex items-center justify-center"><i class="fa-solid fa-layer-group"></i></span>
+                            Kho Trắc Nghiệm Thông Minh (Câu 1 – Câu 34)
+                        </h2>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                            Chọn đáp án để xem giải thích chi tiết ngay lập tức. Dùng <strong>Xáo trộn</strong> để đảo vị trí câu hỏi & A, B, C, D!
+                        </p>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-wrap items-center gap-2.5">
+                        <button onclick="shuffleQuiz()" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-bold text-xs sm:text-sm flex items-center gap-2 shadow-lg shadow-amber-500/20 transition transform active:scale-95">
+                            <i class="fa-solid fa-shuffle"></i>
+                            <span>Xáo trộn câu hỏi & vị trí đáp án</span>
+                        </button>
+                        <button onclick="resetQuiz()" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-xs sm:text-sm border border-slate-700 flex items-center gap-2 transition">
+                            <i class="fa-solid fa-rotate-right"></i>
+                            <span>Làm lại phần trắc nghiệm</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Filters & Live Score Stats -->
+                <div class="mt-5 pt-4 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-4">
+                    <div class="flex flex-wrap gap-1.5">
+                        <button onclick="setQuizFilter('all')" id="filter-all" class="quiz-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-sky-500 text-white">
+                            Tất cả (34)
+                        </button>
+                        <button onclick="setQuizFilter('mcq')" id="filter-mcq" class="quiz-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700">
+                            Nhiều lựa chọn (1-30)
+                        </button>
+                        <button onclick="setQuizFilter('tf')" id="filter-tf" class="quiz-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-500/15 text-amber-400 border border-amber-500/30 hover:bg-amber-500/25">
+                            Đúng/Sai (31-34)
+                        </button>
+                        <button onclick="setQuizFilter('Bài 9')" id="filter-Bài 9" class="quiz-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700">
+                            Bài 9
+                        </button>
+                        <button onclick="setQuizFilter('Bài 11')" id="filter-Bài 11" class="quiz-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700">
+                            Bài 11
+                        </button>
+                        <button onclick="setQuizFilter('Bài 12')" id="filter-Bài 12" class="quiz-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700">
+                            Bài 12
+                        </button>
+                        <button onclick="setQuizFilter('Bài 14')" id="filter-Bài 14" class="quiz-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700">
+                            Bài 14
+                        </button>
+                        <button onclick="setQuizFilter('Bài 15')" id="filter-Bài 15" class="quiz-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700">
+                            Bài 15
+                        </button>
+                        <button onclick="setQuizFilter('wrong')" id="filter-wrong" class="quiz-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-rose-500/15 text-rose-400 border border-rose-500/30 hover:bg-rose-500/25">
+                            <i class="fa-solid fa-triangle-exclamation mr-1"></i> Câu làm sai (<span id="wrong-count-badge">0</span>)
+                        </button>
+                    </div>
+
+                    <!-- Score Pill -->
+                    <div class="flex items-center gap-4 bg-slate-900/80 px-4 py-2 rounded-xl border border-slate-700/70">
+                        <div class="text-xs">
+                            <span class="text-slate-400">Đã làm:</span>
+                            <span id="stat-answered" class="font-bold text-sky-400 ml-1">0/34</span>
+                        </div>
+                        <div class="h-4 w-px bg-slate-700"></div>
+                        <div class="text-xs">
+                            <span class="text-slate-400">Chính xác:</span>
+                            <span id="stat-correct" class="font-bold text-emerald-400 ml-1">0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Questions List -->
+            <div id="quiz-container" class="space-y-5">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECTION 3: PHÒNG LUYỆN TÍNH TOÁN ĐỊA LÍ (CÂU 35 - CÂU 41)
+             ========================================================= -->
+        <section id="section-calc" class="tab-content hidden animate-fade-in">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Left 8 Cols: 7 Short Answer Calculation Exercises -->
+                <div class="lg:col-span-8 space-y-5">
+                    <div class="glass rounded-3xl p-6 border border-emerald-500/20">
+                        <h2 class="font-display text-xl sm:text-2xl font-extrabold flex items-center gap-2.5">
+                            <span class="w-9 h-9 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center"><i class="fa-solid fa-square-root-variable"></i></span>
+                            Phần C: Trắc Nghiệm Trả Lời Ngắn (Câu 35 – Câu 41)
+                        </h2>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                            Nhập kết quả số (hỗ trợ cả dấu phẩy và dấu chấm thập phân) rồi nhấn <strong>Kiểm tra</strong> để xem hướng dẫn giải chi tiết từng bước.
+                        </p>
+                    </div>
+
+                    <div id="calc-questions-list" class="space-y-5">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+
+                <!-- Right 4 Cols: Quick Formula Lab / Geography Calculator -->
+                <div class="lg:col-span-4">
+                    <div class="glass rounded-3xl p-6 border border-amber-500/30 sticky top-28">
+                        <div class="flex items-center gap-2.5 mb-4">
+                            <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center">
+                                <i class="fa-solid fa-wand-magic-sparkles text-lg"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-base">Máy Tính Công Thức Nhanh</h3>
+                                <p class="text-xs text-slate-400">Công cụ kiểm tra & hiểu quy luật</p>
+                            </div>
+                        </div>
+
+                        <!-- Tool 1: Temperature by Altitude -->
+                        <div class="p-4 rounded-2xl bg-slate-900/70 border border-slate-800 mb-4">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-sky-400 mb-2.5 flex items-center gap-1.5">
+                                <i class="fa-solid fa-mountain"></i> 1. Nhiệt độ theo độ cao (0,6°C/100m)
+                            </h4>
+                            <div class="grid grid-cols-3 gap-2 mb-2.5">
+                                <div>
+                                    <label class="text-[11px] text-slate-400 block mb-1">Độ cao 1 (m)</label>
+                                    <input type="number" id="tool-h1" value="0" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-xs focus:outline-none focus:border-sky-400">
+                                </div>
+                                <div>
+                                    <label class="text-[11px] text-slate-400 block mb-1">Nhiệt độ 1 (°C)</label>
+                                    <input type="number" id="tool-t1" value="32" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-xs focus:outline-none focus:border-sky-400">
+                                </div>
+                                <div>
+                                    <label class="text-[11px] text-slate-400 block mb-1">Độ cao 2 (m)</label>
+                                    <input type="number" id="tool-h2" value="2500" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-xs focus:outline-none focus:border-sky-400">
+                                </div>
+                            </div>
+                            <button onclick="runTempTool()" class="w-full py-2 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-500/30 text-xs font-bold transition">
+                                Tính nhiệt độ tại độ cao 2
+                            </button>
+                            <div id="tool-temp-res" class="mt-2 text-xs text-emerald-400 font-medium"></div>
+                        </div>
+
+                        <!-- Tool 2: Amplitude & Ratio -->
+                        <div class="p-4 rounded-2xl bg-slate-900/70 border border-slate-800 mb-4">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2.5 flex items-center gap-1.5">
+                                <i class="fa-solid fa-chart-pie"></i> 2. Biên độ nhiệt & Tỉ trọng (%)
+                            </h4>
+                            <div class="grid grid-cols-2 gap-2 mb-2.5">
+                                <div>
+                                    <label class="text-[11px] text-slate-400 block mb-1">Max / Thành phần</label>
+                                    <input type="number" step="any" id="tool-part" value="30.4" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-xs focus:outline-none focus:border-emerald-400">
+                                </div>
+                                <div>
+                                    <label class="text-[11px] text-slate-400 block mb-1">Min / Tổng số</label>
+                                    <input type="number" step="any" id="tool-total" value="15.1" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-xs focus:outline-none focus:border-emerald-400">
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-2">
+                                <button onclick="runAmpTool()" class="py-2 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-500/30 text-xs font-bold transition">
+                                    Biên độ (Max - Min)
+                                </button>
+                                <button onclick="runRatioTool()" class="py-2 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/30 text-xs font-bold transition">
+                                    Tỉ trọng (%)
+                                </button>
+                            </div>
+                            <div id="tool-ratio-res" class="mt-2 text-xs text-emerald-400 font-medium"></div>
+                        </div>
+
+                        <!-- Tool 3: Salinity Mass -->
+                        <div class="p-4 rounded-2xl bg-slate-900/70 border border-slate-800">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2.5 flex items-center gap-1.5">
+                                <i class="fa-solid fa-water"></i> 3. Lượng muối trong nước biển (‰)
+                            </h4>
+                            <div class="grid grid-cols-2 gap-2 mb-2.5">
+                                <div>
+                                    <label class="text-[11px] text-slate-400 block mb-1">Độ muối (‰)</label>
+                                    <input type="number" step="any" id="tool-salinity" value="34.5" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-xs focus:outline-none focus:border-amber-400">
+                                </div>
+                                <div>
+                                    <label class="text-[11px] text-slate-400 block mb-1">Số lít nước biển</label>
+                                    <input type="number" step="any" id="tool-liters" value="1" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-xs focus:outline-none focus:border-amber-400">
+                                </div>
+                            </div>
+                            <button onclick="runSalinityTool()" class="w-full py-2 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/30 text-xs font-bold transition">
+                                Tính khối lượng muối (g)
+                            </button>
+                            <div id="tool-salinity-res" class="mt-2 text-xs text-emerald-400 font-medium"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECTION 4: CẨM NANG TỰ LUẬN THÔNG MINH (CÂU 42 - CÂU 45)
+             ========================================================= -->
+        <section id="section-essay" class="tab-content hidden animate-fade-in">
+            <div class="glass rounded-3xl p-6 mb-6 border border-amber-500/25 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <h2 class="font-display text-xl sm:text-2xl font-extrabold flex items-center gap-2.5">
+                        <span class="w-9 h-9 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center"><i class="fa-solid fa-lightbulb"></i></span>
+                        Phần D: Cẩm Nang Tự Luận Trọng Tâm (Câu 42 – Câu 45)
+                    </h2>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                        Bật chế độ <strong>Che từ khóa tự nhẩm</strong> để tự kiểm tra trí nhớ (Active Recall), bấm vào từng ô mờ để lật mở!
+                    </p>
+                </div>
+
+                <button onclick="toggleClozeMode()" id="cloze-toggle-btn" class="px-5 py-3 rounded-2xl bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 font-bold text-xs sm:text-sm flex items-center gap-2 shadow-lg shadow-amber-500/25 transition transform active:scale-95 whitespace-nowrap">
+                    <i id="cloze-icon" class="fa-solid fa-eye-slash"></i>
+                    <span id="cloze-btn-text">Bật chế độ Che từ khóa tự nhẩm</span>
+                </button>
+            </div>
+
+            <div id="essay-container" class="space-y-6">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800/80 mt-12 py-6 text-center text-xs text-slate-500">
+        <p>Hệ thống ôn tập tương tác Đề cương Cuối kì 1 • Môn Địa Lí 10 (Năm học 2026–2027)</p>
+    </footer>
+
+    <!-- =========================================================
+         JAVASCRIPT DATA & INTERACTIVE LOGIC
+         ========================================================= -->
+    <script>
+        // ==========================================
+        // 1. DATA: 5 CHẶNG LỘ TRÌNH HỌC TẬP
+        // ==========================================
+        const STAGES_DATA = [
+            {
+                id: 1,
+                badge: "CHẶNG 1 • BÀI 9",
+                title: "Khí Quyển & Các Yếu Tố Khí Hậu",
+                icon: "fa-wind",
+                summary: "Khí quyển là lớp vỏ khí bao quanh Trái Đất, quyết định mọi hiện tượng thời tiết và khí hậu thông qua sự phân bố nhiệt độ, khí áp và gió.",
+                mindmap: [
+                    { label: "Cấu trúc 5 tầng", desc: "Đối lưu (chiếm 80% khối lượng không khí, nơi diễn ra thời tiết), Bình lưu, Tầng giữa, Tầng nhiệt, Tầng khuếch tán." },
+                    { label: "Thành phần không khí", desc: "Nitơ (78% - nhiều nhất), Ôxi (21%), hơi nước & khí khác (1%). Hơi nước tuy nhỏ nhưng sinh ra mây, mưa." },
+                    { label: "Khối khí & Dải hội tụ", desc: "Khối khí chí tuyến (rất nóng), Xích đạo (nóng ẩm). Dải hội tụ nhiệt đới hình thành ở vùng Xích đạo." },
+                    { label: "Nhiệt độ & Gió mùa", desc: "Nhiệt độ giảm dần từ Xích đạo về cực; lục địa nóng nhất; lên cao 100m giảm 0,6°C. Gió mùa hoạt động chủ yếu ở đới nóng do lục địa & đại dương nóng/lạnh không đều theo mùa." }
+                ],
+                flashcards: [
+                    { front: "Khối khí Chí tuyến vs Khối khí Xích đạo khác nhau tính chất gì?", back: "Chí tuyến: RẤT NÓNG.\nXích đạo: NÓNG ẨM (do nhiều đại dương và rừng rậm)." },
+                    { front: "Tại sao gió mùa thường hoạt động ở đới nóng?", back: "Do sự nóng lên hoặc lạnh đi không đều giữa lục địa và đại dương theo mùa tạo sự thay đổi hướng gió." },
+                    { front: "Các khu áp thấp thường có lượng mưa thế nào?", back: "Lượng mưa LỚN (không khí bốc lên cao, lạnh đi, ngưng tụ thành mây và mưa)." },
+                    { front: "Tầng nào chiếm 80% khối lượng không khí của khí quyển?", back: "TẦNG ĐỐI LƯU (tầng sát mặt đất nhất trong 5 tầng khí quyển)." }
+                ],
+                tips: [
+                    "Bẫy hay sai: Nhiệt độ trung bình năm CAO NHẤT ở LỤC ĐỊA (không phải đại dương), và giảm dần từ Xích đạo về cực.",
+                    "Bẫy khối khí: Hễ thấy 'Chí tuyến' chọn RẤT NÓNG; thấy 'Xích đạo' chọn NÓNG ẨM."
+                ]
+            },
+            {
+                id: 2,
+                badge: "CHẶNG 2 • BÀI 11",
+                title: "Thủy Quyển & Nước Trên Lục Địa",
+                icon: "fa-water",
+                summary: "Chế độ nước sông phản ánh đặc điểm khí hậu và địa hình của lưu vực. Hồ đầm và rừng phòng hộ đóng vai trò điều tiết dòng chảy tự nhiên.",
+                mindmap: [
+                    { label: "Nhân tố ảnh hưởng nước sông", desc: "Mưa (quy định dòng chảy), băng tuyết (lũ vào mùa xuân), địa hình dốc (lũ lên nhanh, xuống nhanh), hồ đầm & rừng (điều hòa)." },
+                    { label: "Chế độ nước theo khí hậu", desc: "Miền Xích đạo: nhiều nước quanh năm. Miền Nhiệt đới gió mùa: có 1 mùa lũ và 1 mùa cạn rõ rệt." },
+                    { label: "Phân loại hồ", desc: "Theo nguồn gốc hình thành, chia thành 2 loại: Hồ tự nhiên và Hồ nhân tạo." },
+                    { label: "Phá rừng phòng hộ thượng nguồn", desc: "Hậu quả: mùa lũ nước sông dâng cao đột ngột, mùa cạn mực nước cạn kiệt." }
+                ],
+                flashcards: [
+                    { front: "Nhân tố nào ÍT ảnh hưởng nhất đến chế độ nước sông?", back: "DÒNG BIỂN (vì dòng biển hoạt động ở đại dương, không ảnh hưởng trực tiếp tới sông lục địa)." },
+                    { front: "Sông có nguồn cung cấp là băng tuyết thì mùa lũ vào mùa nào?", back: "MÙA XUÂN (theo đáp án chuẩn đề cương khi nhiệt độ ấm lên làm băng tuyết tan)." },
+                    { front: "Vai trò của hồ, đầm đối với chế độ nước sông là gì?", back: "Làm cho chế độ nước sông ĐIỀU HÒA HƠN." },
+                    { front: "Sông ở miền khí hậu Nhiệt đới gió mùa có đặc điểm gì?", back: "Sông có một mùa lũ và một mùa cạn." }
+                ],
+                tips: [
+                    "Chế độ mưa 'QUY ĐỊNH' chế độ dòng chảy, còn hồ đầm & rừng 'ĐIỀU HÒA' chế độ nước sông.",
+                    "Địa hình miền núi độ dốc lớn → lũ lên nhanh và xuống nhanh."
+                ]
+            },
+            {
+                id: 3,
+                badge: "CHẶNG 3 • BÀI 12",
+                title: "Nước Biển Và Đại Dương",
+                icon: "fa-anchor",
+                summary: "Biển và đại dương có độ muối trung bình 35‰ và 3 vận động không ngừng: sóng biển, thủy triều, dòng biển.",
+                mindmap: [
+                    { label: "Độ muối nước biển", desc: "Trung bình 35‰. LỚN NHẤT ở vùng CHÍ TUYẾN (do bốc hơi lớn, mưa ít). Giảm ở Xích đạo và vùng Cực." },
+                    { label: "Sóng biển", desc: "Hình thức dao động tại chỗ của nước biển, nguyên nhân chủ yếu do GIÓ THỔI." },
+                    { label: "Thủy triều", desc: "Hiện tượng dao động thường xuyên và có chu kì của các khối nước trong các biển và đại dương." },
+                    { label: "Triều cường & Triều kém", desc: "Thẳng hàng (Trăng non/Trăng tròn) → Triều cường lớn nhất. Vuông góc (Trăng khuyết) → Triều kém nhỏ nhất." }
+                ],
+                flashcards: [
+                    { front: "Độ muối nước biển lớn nhất ở vùng vĩ độ nào?", back: "VÙNG CHÍ TUYẾN (không phải Xích đạo! Vì Xích đạo mưa nhiều làm loãng nước biển)." },
+                    { front: "Khi Mặt Trăng, Mặt Trời, Trái Đất VUÔNG GÓC thì thủy triều thế nào?", back: "Dao động thủy triều NHỎ NHẤT (Triều kém)." },
+                    { front: "Độ muối 34,5‰ trong 1 lít nước biển có bao nhiêu gam muối?", back: "34,5g muối (làm tròn đến hàng đơn vị là 35g)." },
+                    { front: "Nguyên nhân chủ yếu hình thành sóng biển là gì?", back: "Do GIÓ THỔI." }
+                ],
+                tips: [
+                    "Nhớ cặp từ khóa: Thẳng hàng = Lớn nhất | Vuông góc = Nhỏ nhất.",
+                    "Độ muối trung bình của nước biển và đại dương luôn là 35‰."
+                ]
+            },
+            {
+                id: 4,
+                badge: "CHẶNG 4 • BÀI 14",
+                title: "Đất Trên Trái Đất (Thổ Nhưỡng)",
+                icon: "fa-seedling",
+                summary: "Đất là lớp vật chất mỏng bao phủ lục địa và đảo, là tư liệu sản xuất không thể thay thế của nông nghiệp nhờ đặc trưng cơ bản là Độ Phì.",
+                mindmap: [
+                    { label: "Đặc trưng cơ bản: Độ phì", desc: "Khả năng cung cấp nước, chất dinh dưỡng và các yếu tố khác (nhiệt độ, không khí) giúp thực vật sinh trưởng và phát triển." },
+                    { label: "4 thành phần chính của đất", desc: "Chất khoáng, chất hữu cơ, nước và không khí." },
+                    { label: "Vai trò của Thực vật", desc: "Hạn chế sự xói mòn của nước, điều hòa nhiệt độ lớp không khí sát mặt đất, điều hòa lượng nước thấm vào đất." },
+                    { label: "Đất vs Lớp vỏ phong hóa", desc: "Vỏ phong hóa tơi xốp vụn bở nhưng KHÔNG có độ phì và chưa có chất hữu cơ. Đất CÓ độ phì và có chất hữu cơ." }
+                ],
+                flashcards: [
+                    { front: "Điểm khác biệt cốt lõi nhất giữa ĐẤT và LỚP VỎ PHONG HÓA là gì?", back: "Đất CÓ ĐỘ PHÌ và chất hữu cơ; Vỏ phong hóa KHÔNG có độ phì và chưa có chất hữu cơ." },
+                    { front: "Đất được cấu tạo bởi 4 thành phần chính nào?", back: "Chất khoáng, chất hữu cơ, nước và không khí." },
+                    { front: "Nhân tố nào hạn chế xói mòn, điều hòa nhiệt độ sát mặt đất và nước thấm?", back: "THỰC VẬT." },
+                    { front: "Cấu trúc các tầng của đất từ trên xuống dưới gồm những tầng nào?", back: "Tầng hữu cơ → Tầng tích tụ → Tầng đá mẹ." }
+                ],
+                tips: [
+                    "Cẩn thận bẫy Câu 32: Đất KHÔNG phải là một thành phần cấu tạo nên vỏ Trái Đất. Đất chỉ là lớp vật chất mỏng bao phủ bề mặt lục địa và đảo!",
+                    "Đặc trưng cơ bản nhất của đất là ĐỘ PHÌ (không phải chất khoáng hay tơi xốp)."
+                ]
+            },
+            {
+                id: 5,
+                badge: "CHẶNG 5 • BÀI 15",
+                title: "Sinh Quyển & Bảo Vệ Nước Ngọt",
+                icon: "fa-leaf",
+                summary: "Sinh quyển là toàn bộ sinh vật sống trên Trái Đất, tham gia trực tiếp vào quá trình hình thành đất và duy trì cân bằng sinh thái.",
+                mindmap: [
+                    { label: "Giới hạn của Sinh quyển", desc: "Ở lục địa, giới hạn phía dưới của sinh quyển xuống tới ĐÁY CỦA LỚP VỎ PHONG HÓA." },
+                    { label: "Vai trò đối với hình thành đất", desc: "Phá hủy đá (phong hóa sinh học), cung cấp tàn tích tạo chất hữu cơ, điều hòa nhiệt độ đất, hạn chế xói mòn đất." },
+                    { label: "Tác động của con người", desc: "Tiêu cực: làm giảm diện tích rừng tự nhiên, thu hẹp nơi ở của động vật." },
+                    { label: "Cấp bách bảo vệ nước ngọt", desc: "Nước ngọt chiếm tỉ lệ rất nhỏ nhưng duy trì sự sống trên đất liền; đang suy giảm do khai thác quá mức, ô nhiễm, BĐKH." }
+                ],
+                flashcards: [
+                    { front: "Ở lục địa, giới hạn phía dưới của sinh quyển xuống tới đáy của lớp nào?", back: "Đáy của LỚP VỎ PHONG HÓA." },
+                    { front: "Tác động tiêu cực của con người đối với sự phân bố sinh vật là gì?", back: "Làm giảm diện tích rừng tự nhiên, thu hẹp nơi ở của động vật." },
+                    { front: "Nêu 4 vai trò của sinh quyển đối với quá trình hình thành đất?", back: "1. Phong hóa sinh học (phá hủy đá)\n2. Cung cấp tàn tích tạo chất hữu cơ\n3. Điều hòa nhiệt độ đất\n4. Hạn chế xói mòn đất." },
+                    { front: "Tại sao bảo vệ nguồn nước ngọt là yêu cầu cấp bách toàn cầu?", back: "Nước ngọt chiếm tỉ lệ rất nhỏ nhưng duy trì sự sống trên đất liền và đang bị suy giảm nghiêm trọng." }
+                ],
+                tips: [
+                    "Ghi nhớ chính xác cụm từ: Giới hạn dưới sinh quyển ở lục địa = ĐÁY CỦA LỚP VỎ PHONG HÓA."
+                ]
+            }
+        ];
+
+        // ==========================================
+        // 2. DATA: ĐẦY ĐỦ 34 CÂU TRẮC NGHIỆM (30 MCQ + 4 ĐÚNG/SAI)
+        // ==========================================
+        const QUIZ_DATA = [
+            // --- BÀI 9 (Câu 1 - 12) ---
+            {
+                id: 1, type: 'mcq', lesson: 'Bài 9',
+                q: 'Cấu trúc khí quyển gồm',
+                options: ['3 tầng.', '4 tầng.', '5 tầng.', '6 tầng.'],
+                answer: 2,
+                exp: 'Khí quyển gồm 5 tầng từ dưới lên trên: tầng đối lưu, tầng bình lưu, tầng giữa, tầng nhiệt và tầng khuếch tán.'
+            },
+            {
+                id: 2, type: 'mcq', lesson: 'Bài 9',
+                q: 'Thành phần chính trong không khí là khí',
+                options: ['Nitơ.', 'Ôxi.', 'Cacbonic.', 'Hơi nước.'],
+                answer: 0,
+                exp: 'Khí Nitơ chiếm tỉ lệ lớn nhất (khoảng 78%), sau đó đến Ôxi (21%), hơi nước và các khí khác (1%).'
+            },
+            {
+                id: 3, type: 'mcq', lesson: 'Bài 9',
+                q: 'Chiếm đến 80% khối lượng không khí của khí quyển là tầng',
+                options: ['đối lưu.', 'bình lưu.', 'tầng nhiệt.', 'tầng giữa.'],
+                answer: 0,
+                exp: 'Tầng đối lưu nằm sát mặt đất, tập trung tới 80% khối lượng không khí và hầu hết hơi nước.'
+            },
+            {
+                id: 4, type: 'mcq', lesson: 'Bài 9',
+                q: 'Dải hội tụ nhiệt đới được tạo thành ở khu vực',
+                options: ['xích đạo.', 'chí tuyến.', 'ôn đới.', 'cực.'],
+                answer: 0,
+                exp: 'Dải hội tụ nhiệt đới được hình thành ở khu vực xích đạo do sự gặp nhau của hai khối khí tín phong Bắc bán cầu và Nam bán cầu.'
+            },
+            {
+                id: 5, type: 'mcq', lesson: 'Bài 9',
+                q: 'Khí quyển là',
+                options: [
+                    'quyển chứa toàn bộ chất khí.',
+                    'khoảng không gian bao quanh Trái Đất.',
+                    'lớp không khí có độ dày khoảng 500 km.',
+                    'lớp không khí bao quanh Trái Đất, chịu ảnh hưởng của vũ trụ.'
+                ],
+                answer: 3,
+                exp: 'Theo khái niệm SGK Địa lí 10: Khí quyển là lớp không khí bao quanh Trái Đất, luôn chịu ảnh hưởng của vũ trụ, trước hết là Mặt Trời.'
+            },
+            {
+                id: 6, type: 'mcq', lesson: 'Bài 9',
+                q: 'Khối khí chí tuyến (nhiệt đới) có tính chất',
+                options: ['rất lạnh.', 'lạnh.', 'rất nóng.', 'nóng ẩm.'],
+                answer: 2,
+                exp: 'Khối khí chí tuyến (nhiệt đới) hình thành ở vùng chí tuyến có tính chất rất nóng.'
+            },
+            {
+                id: 7, type: 'mcq', lesson: 'Bài 9',
+                q: 'Khối khí xích đạo có tính chất',
+                options: ['rất lạnh.', 'lạnh.', 'rất nóng.', 'nóng ẩm.'],
+                answer: 3,
+                exp: 'Khối khí xích đạo hình thành trên vùng xích đạo nhiều đại dương và rừng rậm nên có tính chất nóng ẩm.'
+            },
+            {
+                id: 8, type: 'mcq', lesson: 'Bài 9',
+                q: 'Nhiệt độ trung bình năm theo vĩ độ có đặc điểm',
+                options: [
+                    'tăng dần từ Xích đạo về cực.',
+                    'giảm dần từ cực về Xích đạo.',
+                    'giảm dần từ Xích đạo về cực.',
+                    'không thay đổi theo vĩ độ.'
+                ],
+                answer: 2,
+                exp: 'Do góc nhập xạ giảm dần từ Xích đạo về hai cực nên nhiệt độ trung bình năm cũng giảm dần từ Xích đạo về cực.'
+            },
+            {
+                id: 9, type: 'mcq', lesson: 'Bài 9',
+                q: 'Nhiệt độ trung bình năm cao nhất ở',
+                options: ['bán cầu Tây.', 'đại dương.', 'lục địa.', 'bán cầu Đông.'],
+                answer: 2,
+                exp: 'Lục địa hấp thụ nhiệt nhanh và tỏa nhiệt nhanh nên có nhiệt độ trung bình năm cao nhất (và biên độ nhiệt lớn nhất) so với đại dương.'
+            },
+            {
+                id: 10, type: 'mcq', lesson: 'Bài 9',
+                q: 'Gió mùa thường hoạt động ở',
+                options: ['đới nóng.', 'đới lạnh.', 'đới ôn hòa.', 'đới cận nhiệt.'],
+                answer: 0,
+                exp: 'Gió mùa phân bố chủ yếu ở đới nóng (như Nam Á, Đông Nam Á, Đông Phi, Đông Bắc Ôxtrâylia) và một số nơi thuộc vĩ độ trung bình.'
+            },
+            {
+                id: 11, type: 'mcq', lesson: 'Bài 9',
+                q: 'Các khu áp thấp thường là nơi có lượng mưa',
+                options: ['lớn.', 'nhỏ.', 'trung bình.', 'rất nhỏ.'],
+                answer: 0,
+                exp: 'Ở khu áp thấp, không khí ẩm bị hút vào và đẩy lên cao, gặp lạnh ngưng tụ tạo mây và gây mưa lớn.'
+            },
+            {
+                id: 12, type: 'mcq', lesson: 'Bài 9',
+                q: 'Nguyên nhân chủ yếu dẫn đến sự hình thành gió mùa trên Trái Đất là sự nóng lên hoặc lạnh đi không đều giữa',
+                options: [
+                    'các vĩ độ theo mùa.',
+                    'lục địa và đại dương theo mùa.',
+                    'các kinh độ theo mùa.',
+                    'các bán cầu theo mùa.'
+                ],
+                answer: 1,
+                exp: 'Sự nóng lên và lạnh đi không đều giữa lục địa và đại dương theo mùa (mùa hạ và mùa đông) tạo ra các trung tâm khí áp trái ngược nhau, sinh ra gió mùa.'
+            },
+
+            // --- BÀI 11 (Câu 13 - 21) ---
+            {
+                id: 13, type: 'mcq', lesson: 'Bài 11',
+                q: 'Nhân tố nào sau đây ít ảnh hưởng đến chế độ nước sông?',
+                options: ['Chế độ mưa.', 'Băng tuyết.', 'Địa hình.', 'Dòng biển.'],
+                answer: 3,
+                exp: 'Dòng biển là chuyển động của nước trong biển và đại dương, nên ít ảnh hưởng nhất đến chế độ nước sông trên lục địa.'
+            },
+            {
+                id: 14, type: 'mcq', lesson: 'Bài 11',
+                q: 'Phân loại hồ theo nguồn gốc hình thành, có các loại',
+                options: [
+                    'hồ băng hà và hồ nhân tạo.',
+                    'hồ tự nhiên và hồ nhân tạo.',
+                    'hồ tự nhiên và hồ móng ngựa.',
+                    'hồ băng hà và hồ miệng núi lửa.'
+                ],
+                answer: 1,
+                exp: 'Theo nguồn gốc hình thành, hồ được chia thành 2 loại chính: hồ tự nhiên (móng ngựa, kiến tạo, miệng núi lửa, băng hà...) và hồ nhân tạo.'
+            },
+            {
+                id: 15, type: 'mcq', lesson: 'Bài 11',
+                q: 'Sông ngòi ở miền khí hậu nào dưới đây có đặc điểm là nhiều nước quanh năm?',
+                options: [
+                    'Khí hậu nhiệt đới gió mùa.',
+                    'Khí hậu cận nhiệt đới gió mùa.',
+                    'Khí hậu ôn đới lục địa.',
+                    'Khí hậu xích đạo.'
+                ],
+                answer: 3,
+                exp: 'Miền khí hậu xích đạo có mưa lớn và đều quanh năm nên sông ngòi lúc nào cũng đầy nước (ví dụ sông Amadôn, sông Côngô).'
+            },
+            {
+                id: 16, type: 'mcq', lesson: 'Bài 11',
+                q: 'Chế độ mưa ảnh hưởng tới chế độ nước sông là',
+                options: [
+                    'điều tiết chế độ dòng chảy sông.',
+                    'quy định chế độ dòng chảy sông.',
+                    'tăng rất nhanh lưu lượng dòng chảy.',
+                    'quy định tốc độ dòng chảy sông.'
+                ],
+                answer: 1,
+                exp: 'Chế độ mưa (nguồn cung cấp nước chủ yếu) quy định chế độ dòng chảy sông (mùa lũ trùng mùa mưa, mùa cạn trùng mùa khô).'
+            },
+            {
+                id: 17, type: 'mcq', lesson: 'Bài 11',
+                q: 'Hồ, đầm là nhân tố làm cho',
+                options: [
+                    'mùa lũ kéo dài hơn.',
+                    'lũ trên các sông lên cao hơn.',
+                    'chế độ nước sông điều hoà hơn.',
+                    'mùa lũ trở nên dữ dội hơn.'
+                ],
+                answer: 2,
+                exp: 'Hồ, đầm tích nước vào mùa lũ và cung cấp nước vào mùa cạn, giúp chế độ nước sông điều hòa hơn.'
+            },
+            {
+                id: 18, type: 'mcq', lesson: 'Bài 11',
+                q: 'Sông ở miền khí hậu nhiệt đới gió mùa có đặc điểm nào sau đây?',
+                options: [
+                    'Sông lúc nào cũng đầy nước.',
+                    'Chế độ nước sông điều hoà.',
+                    'Sông chỉ có nước vào mùa xuân.',
+                    'Sông có một mùa lũ và một mùa cạn.'
+                ],
+                answer: 3,
+                exp: 'Khí hậu nhiệt đới gió mùa có hai mùa mưa và khô rõ rệt nên sông có một mùa lũ và một mùa cạn.'
+            },
+            {
+                id: 19, type: 'mcq', lesson: 'Bài 11',
+                q: 'Các sông có nguồn cung cấp nước là băng tuyết thì mùa lũ của sông vào mùa nào trong năm?',
+                options: ['Mùa hạ.', 'Mùa xuân.', 'Mùa đông.', 'Cuối thu.'],
+                answer: 1,
+                exp: 'Theo đáp án đề cương: khi bước sang mùa xuân, nhiệt độ tăng lên làm băng tuyết tan mạnh tạo ra mùa lũ trên sông.'
+            },
+            {
+                id: 20, type: 'mcq', lesson: 'Bài 11',
+                q: 'Các sông ở miền núi có lũ lên nhanh và xuống nhanh là do',
+                options: [
+                    'có rừng che phủ.',
+                    'có nhiều hồ, đầm.',
+                    'độ dốc của địa hình.',
+                    'đặc điểm của đất dễ thấm nước.'
+                ],
+                answer: 2,
+                exp: 'Địa hình miền núi có độ dốc lớn làm nước mưa tập trung nhanh và chảy xiết nên lũ lên nhanh và rút nhanh.'
+            },
+            {
+                id: 21, type: 'mcq', lesson: 'Bài 11',
+                q: 'Việc phá hoại rừng phòng hộ ở thượng nguồn sông, sẽ dẫn tới hậu quả là',
+                options: [
+                    'mực nước sông quanh năm thấp, sông chảy chậm chạp.',
+                    'mực nước sông quanh năm cao, sông chảy siết.',
+                    'mùa lũ nước sông dâng cao đột ngột, mùa cạn mực nước cạn kiệt.',
+                    'sông sẽ không còn nước, chảy quanh co uốn khúc.'
+                ],
+                answer: 2,
+                exp: 'Mất rừng thượng nguồn làm mất khả năng giữ nước và điều tiết, khiến mùa lũ nước dâng cao đột ngột (lũ quét) và mùa cạn thiếu nước trầm trọng.'
+            },
+
+            // --- BÀI 12 (Câu 22 - 25) ---
+            {
+                id: 22, type: 'mcq', lesson: 'Bài 12',
+                q: 'Độ muối nước biển lớn nhất ở vùng',
+                options: ['xích đạo.', 'chí tuyến.', 'cực.', 'ôn đới.'],
+                answer: 1,
+                exp: 'Vùng chí tuyến có lượng bốc hơi rất lớn trong khi lượng mưa ít nên độ muối nước biển lớn nhất (khoảng 36,8‰).'
+            },
+            {
+                id: 23, type: 'mcq', lesson: 'Bài 12',
+                q: 'Nguyên nhân chủ yếu hình thành sóng là do',
+                options: ['nước chảy.', 'gió thổi.', 'băng tan.', 'mưa rơi.'],
+                answer: 1,
+                exp: 'Sóng biển là hình thức dao động tại chỗ của nước biển, nguyên nhân chủ yếu là do gió thổi.'
+            },
+            {
+                id: 24, type: 'mcq', lesson: 'Bài 12',
+                q: 'Thủy triều là hiện tượng dao động thường xuyên và có chu kì của các khối nước trong',
+                options: ['các dòng sông lớn.', 'các ao hồ.', 'các đầm lầy.', 'các biển và đại dương.'],
+                answer: 3,
+                exp: 'Thủy triều là hiện tượng dao động thường xuyên và có chu kì của các khối nước trong các biển và đại dương do sức hút của Mặt Trăng và Mặt Trời.'
+            },
+            {
+                id: 25, type: 'mcq', lesson: 'Bài 12',
+                q: 'Khi Mặt Trăng, Mặt Trời và Trái Đất ở vị trí như thế nào thì dao động của thủy triều nhỏ nhất?',
+                options: ['Thẳng hàng.', 'Vòng cung.', 'Đối xứng.', 'Vuông góc.'],
+                answer: 3,
+                exp: 'Khi Mặt Trăng, Mặt Trời và Trái Đất nằm vuông góc với nhau (ngày trăng khuyết), lực hút triệt tiêu bớt nhau nên dao động thủy triều nhỏ nhất (triều kém).'
+            },
+
+            // --- BÀI 14 (Câu 26 - 28) ---
+            {
+                id: 26, type: 'mcq', lesson: 'Bài 14',
+                q: 'Đặc trưng của đất (thổ nhưỡng) là',
+                options: ['tơi xốp.', 'độ phì.', 'độ ẩm.', 'vụn bở.'],
+                answer: 1,
+                exp: 'Đặc trưng cơ bản nhất của đất là độ phì (khả năng cung cấp nước, dinh dưỡng, nhiệt, khí cho thực vật sinh trưởng và phát triển).'
+            },
+            {
+                id: 27, type: 'mcq', lesson: 'Bài 14',
+                q: 'Đất được cấu tạo bởi các thành phần chính là',
+                options: [
+                    'nước, chất hữu cơ, không khí.',
+                    'chất khoáng, chất hữu cơ, nước.',
+                    'chất hữu cơ, nước và không khí.',
+                    'chất khoáng, chất hữu cơ, nước và không khí.'
+                ],
+                answer: 3,
+                exp: 'Đất gồm 4 thành phần chính: chất khoáng, chất hữu cơ, nước và không khí.'
+            },
+            {
+                id: 28, type: 'mcq', lesson: 'Bài 14',
+                q: 'Nhân tố nào hạn chế sự xói mòn của nước, điều hòa nhiệt độ ở lớp không khí sát mặt đất, điều hòa lại lượng nước thấm vào đất?',
+                options: ['Động vật.', 'Địa hình.', 'Thực vật.', 'Thời gian.'],
+                answer: 2,
+                exp: 'Thảm thực vật che phủ mặt đất giúp cản dòng chảy mặt (hạn chế xói mòn), điều hòa nhiệt độ và lượng nước thấm xuống đất.'
+            },
+
+            // --- BÀI 15 (Câu 29 - 30) ---
+            {
+                id: 29, type: 'mcq', lesson: 'Bài 15',
+                q: 'Ở lục địa, giới hạn phía dưới của sinh quyển xuống tới đáy của',
+                options: [
+                    'lớp phủ thổ nhưỡng.',
+                    'lớp vỏ phong hoá.',
+                    'lớp dưới của đá gốc.',
+                    'lớp vỏ lục địa.'
+                ],
+                answer: 1,
+                exp: 'Ở lục địa, giới hạn phía dưới của sinh quyển xuống tới đáy của lớp vỏ phong hóa (nơi vẫn còn rễ cây và vi sinh vật hoạt động).'
+            },
+            {
+                id: 30, type: 'mcq', lesson: 'Bài 15',
+                q: 'Tác động tiêu cực của con người đối với sự phân bố sinh vật là',
+                options: [
+                    'làm giảm diện tích rừng tự nhiên, thu hẹp nơi ở của động vật.',
+                    'mở rộng phạm vi phân bố của nhiều loại cây trồng.',
+                    'đưa các giống vật nuôi từ lục địa này sang lục địa khác.',
+                    'trồng rừng, mở rộng diện tích rừng ở nhiều khu vực.'
+                ],
+                answer: 0,
+                exp: 'Phá rừng, khai thác quá mức làm giảm diện tích rừng tự nhiên và thu hẹp môi trường sống của động vật là tác động tiêu cực.'
+            },
+
+            // --- PHẦN B: TRẮC NGHIỆM DẠNG ĐÚNG / SAI (Câu 31 - 34) ---
+            {
+                id: 31, type: 'tf', lesson: 'Bài 11',
+                q: 'Các hoạt động của con người có những tác động tiêu cực nào đến nguồn nước ngọt trên Trái Đất? Lựa chọn đáp án Đúng hoặc Sai cho các ý a, b, c, d:',
+                items: [
+                    { code: 'a', text: 'Ô nhiễm nguồn nước do các hoạt động công nghiệp và sinh hoạt.', ans: true, exp: 'Đúng. Nước thải công nghiệp và sinh hoạt chưa qua xử lý gây ô nhiễm nghiêm trọng nguồn nước ngọt.' },
+                    { code: 'b', text: 'Gia tăng các số lượng suối khoáng, mạch nước nóng ngầm,..', ans: false, exp: 'Sai. Đây không phải tác động tiêu cực của con người đến nguồn nước ngọt.' },
+                    { code: 'c', text: 'Xây dựng các công trình thủy điện, làm thay đổi dòng chảy của sông.', ans: true, exp: 'Đúng. Việc đắp đập thủy điện làm biến đổi chế độ dòng chảy tự nhiên và hệ sinh thái hạ lưu.' },
+                    { code: 'd', text: 'Tăng cường trồng rừng, giúp bảo vệ nguồn nước.', ans: false, exp: 'Sai. Trồng rừng bảo vệ nguồn nước là tác động TÍCH CỰC, không phải tiêu cực.' }
+                ]
+            },
+            {
+                id: 32, type: 'tf', lesson: 'Bài 14',
+                q: 'Cho thông tin sau: “Đất là lớp vật chất mỏng bao phủ bề mặt các lục địa và đảo, được tạo thành do quá trình phong hoá các loại đá. Đặc trưng cơ bản của đất là độ phì. Độ phì là khả năng đất cung cấp nước, các chất dinh dưỡng và các yếu tố khác (như nhiệt độ, không khí,...), thực vật sinh trưởng và phát triển.”',
+                items: [
+                    { code: 'a', text: 'Đất là một thành phần cấu tạo nên vỏ Trái Đất.', ans: false, exp: 'Sai. Vỏ Trái Đất được cấu tạo bởi các loại đá và khoáng vật; đất chỉ là lớp vật chất mỏng bao phủ bề mặt các lục địa và đảo.' },
+                    { code: 'b', text: 'Đất là tư liệu sản xuất không thể thay thế của nông nghiệp.', ans: true, exp: 'Đúng. Cây trồng muốn sinh trưởng bắt buộc phải dựa vào độ phì của đất nên đất là tư liệu sản xuất không thể thay thế.' },
+                    { code: 'c', text: 'Thành phần cấu tạo nên đất chủ yếu là nước.', ans: false, exp: 'Sai. Thành phần chiếm tỉ lệ lớn nhất cấu tạo nên đất là chất khoáng (khoảng 45%).' },
+                    { code: 'd', text: 'Đặc trưng cơ bản nhất của đất là chất khoáng.', ans: false, exp: 'Sai. Đặc trưng cơ bản nhất của đất là ĐỘ PHÌ.' }
+                ]
+            },
+            {
+                id: 33, type: 'tf', lesson: 'Bài 9',
+                q: 'Cho thông tin sau: “Khí quyển, lớp vỏ khí bao quanh Trái Đất, đóng vai trò vô cùng quan trọng đối với sự sống. Thành phần chính của khí quyển là nitơ và oxy, cùng với một lượng nhỏ các khí khác như argon, carbon dioxide và hơi nước. Chính hơi nước là yếu tố quyết định sự hình thành mây, mưa và các hiện tượng khí tượng khác.”',
+                items: [
+                    { code: 'a', text: 'Thành phần chính của khí quyển là nito và oxy, cùng một lượng nhỏ các khí khác.', ans: true, exp: 'Đúng. Nitơ (78%), Ôxi (21%) và 1% hơi nước cùng các khí khác.' },
+                    { code: 'b', text: 'Khí quyển là lớp vỏ khí bao quanh Trái Đất.', ans: true, exp: 'Đúng theo định nghĩa trong đoạn thông tin.' },
+                    { code: 'c', text: 'Thành phần chính của khí quyển chỉ gồm nito và oxy.', ans: false, exp: 'Sai. Ngoài nitơ và oxy còn có một lượng nhỏ các khí khác như argon, CO2, hơi nước.' },
+                    { code: 'd', text: 'Hơi nước không phải là thành phần của khí quyển.', ans: false, exp: 'Sai. Hơi nước là thành phần tuy nhỏ nhưng quyết định sự hình thành mây, mưa và các hiện tượng khí tượng.' }
+                ]
+            },
+            {
+                id: 34, type: 'tf', lesson: 'Bài 9',
+                q: 'Cho thông tin sau: “Gió là sự chuyển động của không khí từ vùng có áp suất cao về vùng có áp suất thấp. Sự chênh lệch áp suất này thường do sự phân bố không đều của nhiệt độ trên bề mặt Trái Đất gây ra. Vùng có nhiệt độ cao, không khí nở ra, trở nên nhẹ hơn và bốc lên, tạo thành vùng áp thấp. Ngược lại, vùng có nhiệt độ thấp, không khí co lại, trở nên nặng hơn và chìm xuống, tạo thành vùng áp cao. Sự chuyển động của không khí từ vùng áp cao về vùng áp thấp chính là gió.”',
+                items: [
+                    { code: 'a', text: 'Nguyên nhân trực tiếp sinh ra gió là sự chênh lệch khí áp giữa các vùng.', ans: true, exp: 'Đúng. Không khí luôn chuyển động từ nơi có khí áp cao về nơi có khí áp thấp tạo thành gió.' },
+                    { code: 'b', text: 'Vùng có nhiệt độ cao, không khí co lại và chìm xuống tạo thành vùng áp cao.', ans: false, exp: 'Sai. Vùng có nhiệt độ cao thì không khí nở ra, nhẹ hơn và bốc lên tạo thành vùng ÁP THẤP.' },
+                    { code: 'c', text: 'Ban ngày, gió ở vùng ven biển thổi từ đất liền ra biển do đất liền nóng hơn.', ans: false, exp: 'Sai. Ban ngày đất liền nóng hơn biển → hình thành áp thấp ở đất liền, áp cao ở biển → gió thổi từ BIỂN vào ĐẤT LIỀN (gió biển).' },
+                    { code: 'd', text: 'Chênh lệch khí áp do nhiệt độ bề mặt Trái Đất phân bố không đều.', ans: true, exp: 'Đúng theo đoạn thông tin đã nêu.' }
+                ]
+            }
+        ];
+
+        // ==========================================
+        // 3. DATA: ĐẦY ĐỦ 7 CÂU TRẢ LỜI NGẮN (CÂU 35 - 41)
+        // ==========================================
+        const CALC_DATA = [
+            {
+                id: 35, lesson: 'Bài 9',
+                question: 'Ở chân núi có nhiệt độ không khí là 32°C; đến độ cao 2500m thì nhiệt độ ở đỉnh núi lúc đó là bao nhiêu °C?',
+                answer: 17, tolerance: 0.05, unit: '°C',
+                steps: [
+                    'Quy luật đai cao: Cứ lên cao 100m thì nhiệt độ giảm 0,6°C.',
+                    'Khi lên cao 2500m, nhiệt độ giảm xuống là: 0,6 × (2500 / 100) = 15°C.',
+                    'Nhiệt độ tại đỉnh núi lúc đó là: 32°C − 15°C = 17°C.'
+                ]
+            },
+            {
+                id: 36, lesson: 'Bài 9',
+                question: `Cho bảng số liệu nhiệt độ không khí trung bình các tháng trong năm 2022 tại Nam Định (Đơn vị: °C):<br>
+                <div class="overflow-x-auto my-2.5">
+                    <table class="w-full text-xs text-center border-collapse border border-slate-700">
+                        <tr class="bg-slate-800 text-sky-300">
+                            <th class="border border-slate-700 p-1.5">Tháng</th>
+                            <th class="border border-slate-700 p-1.5">1</th><th class="border border-slate-700 p-1.5">2</th><th class="border border-slate-700 p-1.5">3</th>
+                            <th class="border border-slate-700 p-1.5">4</th><th class="border border-slate-700 p-1.5">5</th><th class="border border-slate-700 p-1.5">6</th>
+                            <th class="border border-slate-700 p-1.5">7</th><th class="border border-slate-700 p-1.5">8</th><th class="border border-slate-700 p-1.5">9</th>
+                            <th class="border border-slate-700 p-1.5">10</th><th class="border border-slate-700 p-1.5">11</th><th class="border border-slate-700 p-1.5">12</th>
+                        </tr>
+                        <tr class="bg-slate-900/70">
+                            <td class="border border-slate-700 p-1.5 font-bold">Nhiệt độ</td>
+                            <td class="border border-slate-700 p-1.5">18,1</td><td class="border border-slate-700 p-1.5 text-sky-400 font-bold">15,1</td><td class="border border-slate-700 p-1.5">22,5</td>
+                            <td class="border border-slate-700 p-1.5">23,9</td><td class="border border-slate-700 p-1.5">26,4</td><td class="border border-slate-700 p-1.5 text-amber-400 font-bold">30,4</td>
+                            <td class="border border-slate-700 p-1.5">29,9</td><td class="border border-slate-700 p-1.5">29,0</td><td class="border border-slate-700 p-1.5">28,1</td>
+                            <td class="border border-slate-700 p-1.5">24,8</td><td class="border border-slate-700 p-1.5">24,9</td><td class="border border-slate-700 p-1.5">17,0</td>
+                        </tr>
+                    </table>
+                </div>
+                Căn cứ vào bảng số liệu, cho biết biên độ nhiệt độ năm tại Nam Định năm 2022 là bao nhiêu °C (làm tròn kết quả đến hàng đơn vị của °C)?`,
+                answer: 15, tolerance: 0.05, unit: '°C',
+                steps: [
+                    'Nhiệt độ tháng cao nhất là tháng 6: 30,4°C.',
+                    'Nhiệt độ tháng thấp nhất là tháng 2: 15,1°C.',
+                    'Biên độ nhiệt độ năm = 30,4 − 15,1 = 15,3°C → làm tròn đến hàng đơn vị là 15°C.'
+                ]
+            },
+            {
+                id: 37, lesson: 'Bài 9',
+                question: `Cho bảng số liệu lượng mưa các tháng năm 2021 tại trạm quan trắc Đà Nẵng (Đơn vị: mm):<br>
+                <div class="overflow-x-auto my-2.5">
+                    <table class="w-full text-xs text-center border-collapse border border-slate-700">
+                        <tr class="bg-slate-800 text-sky-300">
+                            <th class="border border-slate-700 p-1.5">Tháng</th>
+                            <th class="border border-slate-700 p-1.5">1</th><th class="border border-slate-700 p-1.5">2</th><th class="border border-slate-700 p-1.5">3</th>
+                            <th class="border border-slate-700 p-1.5">4</th><th class="border border-slate-700 p-1.5">5</th><th class="border border-slate-700 p-1.5">6</th>
+                            <th class="border border-slate-700 p-1.5">7</th><th class="border border-slate-700 p-1.5">8</th><th class="border border-slate-700 p-1.5">9</th>
+                            <th class="border border-slate-700 p-1.5">10</th><th class="border border-slate-700 p-1.5">11</th><th class="border border-slate-700 p-1.5">12</th>
+                        </tr>
+                        <tr class="bg-slate-900/70">
+                            <td class="border border-slate-700 p-1.5 font-bold">Lượng mưa</td>
+                            <td class="border border-slate-700 p-1.5">34,7</td><td class="border border-slate-700 p-1.5">32,1</td><td class="border border-slate-700 p-1.5">14,6</td>
+                            <td class="border border-slate-700 p-1.5">24,1</td><td class="border border-slate-700 p-1.5">2,1</td><td class="border border-slate-700 p-1.5">38,5</td>
+                            <td class="border border-slate-700 p-1.5">12,5</td><td class="border border-slate-700 p-1.5">93,5</td><td class="border border-slate-700 p-1.5">800,4</td>
+                            <td class="border border-slate-700 p-1.5">782,8</td><td class="border border-slate-700 p-1.5">271,0</td><td class="border border-slate-700 p-1.5">485,8</td>
+                        </tr>
+                    </table>
+                </div>
+                Căn cứ vào bảng số liệu trên, tính tổng lượng mưa năm 2021 của Đà Nẵng (làm tròn kết quả đến hàng đơn vị của mm)?`,
+                answer: 2592, tolerance: 0.5, unit: 'mm',
+                steps: [
+                    'Tổng lượng mưa năm = tổng lượng mưa 12 tháng cộng lại:',
+                    '34,7 + 32,1 + 14,6 + 24,1 + 2,1 + 38,5 + 12,5 + 93,5 + 800,4 + 782,8 + 271,0 + 485,8 = 2592,1 mm.',
+                    'Làm tròn kết quả đến hàng đơn vị: 2592 mm.'
+                ]
+            },
+            {
+                id: 38, lesson: 'Bài 15',
+                question: 'Biết tổng diện tích rừng của nước ta năm 2021 là 14,7 triệu ha, diện tích rừng tự nhiên là 10,1 triệu ha. Hãy cho biết tỉ lệ diện tích rừng tự nhiên trong tổng diện tích rừng cả nước là bao nhiêu phần trăm (làm tròn kết quả đến một chữ số thập phân của %)?',
+                answer: 68.7, tolerance: 0.05, unit: '%',
+                steps: [
+                    'Công thức tính tỉ trọng: (Diện tích rừng tự nhiên / Tổng diện tích rừng) × 100.',
+                    'Tỉ lệ diện tích rừng tự nhiên = (10,1 / 14,7) × 100 ≈ 68,707% → làm tròn 1 chữ số thập phân là 68,7%.'
+                ]
+            },
+            {
+                id: 39, lesson: 'Bài 9',
+                question: 'Tại độ cao 1000 m trên dãy núi Hoàng Liên Sơn có nhiệt độ là 18°C, cùng thời điểm này nhiệt độ ở độ cao 2800 m là bao nhiêu °C (làm tròn kết quả đến hàng đơn vị của °C)?',
+                answer: 7, tolerance: 0.05, unit: '°C',
+                steps: [
+                    'Chênh lệch độ cao giữa hai điểm là: 2800 − 1000 = 1800 m.',
+                    'Cứ lên cao 100m nhiệt độ giảm 0,6°C → Nhiệt độ giảm là: (1800 / 100) × 0,6 = 10,8°C.',
+                    'Nhiệt độ ở độ cao 2800 m là: 18°C − 10,8°C = 7,2°C → làm tròn đến hàng đơn vị là 7°C.'
+                ]
+            },
+            {
+                id: 40, lesson: 'Bài 12',
+                question: 'Một mẫu nước biển có độ muối là 34,5‰. Nếu lấy 1 lít nước biển, khối lượng muối trong đó là bao nhiêu gram (làm tròn kết quả đến hàng đơn vị của gram)?',
+                answer: 35, tolerance: 0.05, unit: 'gram',
+                steps: [
+                    '1 lít nước biển nặng khoảng 1000g.',
+                    'Độ muối 34,5‰ nghĩa là có 34,5g muối hòa tan trong 1000g nước biển.',
+                    'Làm tròn đến hàng đơn vị là 35 gram.'
+                ]
+            },
+            {
+                id: 41, lesson: 'Bài 12',
+                question: 'Nước biển và đại dương có độ muối trung bình là bao nhiêu phần nghìn (‰)?',
+                answer: 35, tolerance: 0.05, unit: '‰',
+                steps: [
+                    'Theo SGK Địa lí 10 (Bài 12), độ muối trung bình của nước biển và đại dương là 35 phần nghìn (35‰).'
+                ]
+            }
+        ];
+
+        // ==========================================
+        // 4. DATA: ĐẦY ĐỦ 4 CÂU TỰ LUẬN (CÂU 42 - 45)
+        // ==========================================
+        const ESSAY_DATA = [
+            {
+                id: 42, lesson: 'Bài 11',
+                question: 'Câu 42. Trình bày các nhân tố ảnh hưởng chế độ nước sông.',
+                html: `
+                    <div class="space-y-3 text-xs sm:text-sm leading-relaxed">
+                        <div>
+                            <strong class="text-emerald-400">1. Nguồn cấp nước:</strong>
+                            <ul class="list-disc list-inside pl-2 mt-1 space-y-1">
+                                <li>Nơi sông chủ yếu nhận nước mưa, <span class="cloze-word">mùa lũ thường trùng mùa mưa</span>.</li>
+                                <li>Sông ở vùng lạnh hoặc núi cao có thể lũ vào <span class="cloze-word">mùa xuân – hạ do băng tuyết tan</span>.</li>
+                                <li><span class="cloze-word">Nước ngầm</span> giúp bổ sung đều hơn trong năm.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong class="text-sky-400">2. Địa hình, đất đá và thảm thực vật:</strong>
+                            <ul class="list-disc list-inside pl-2 mt-1 space-y-1">
+                                <li><span class="cloze-word">Địa hình dốc</span> làm nước tập trung nhanh, lũ lên nhanh; đồng bằng có độ dốc nhỏ, dòng chảy chậm.</li>
+                                <li>Đất đá dễ thấm và <span class="cloze-word">rừng giữ nước</span> làm giảm dòng chảy mặt, tăng thấm, <span class="cloze-word">điều hoà dòng chảy</span>; mất rừng làm tăng nguy cơ lũ.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong class="text-amber-400">3. Hồ, đầm và diện tích lưu vực:</strong>
+                            <ul class="list-disc list-inside pl-2 mt-1 space-y-1">
+                                <li><span class="cloze-word">Hồ chứa nước</span> vào mùa mưa và bổ sung vào mùa cạn, giúp <span class="cloze-word">điều hoà chế độ nước</span>.</li>
+                                <li><span class="cloze-word">Lưu vực rộng</span> có thể nhận nước từ nhiều nguồn, ảnh hưởng thời gian tập trung nước.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong class="text-purple-400">4. Con người:</strong>
+                            <ul class="list-disc list-inside pl-2 mt-1 space-y-1">
+                                <li>Xây dựng công trình <span class="cloze-word">thủy lợi, thủy điện, đê điều</span> và <span class="cloze-word">trồng rừng, phá rừng</span> đều làm thay đổi chế độ nước sông.</li>
+                            </ul>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                id: 43, lesson: 'Bài 15',
+                question: 'Câu 43. Sinh quyển có vai trò như thế nào đối với quá trình hình thành đất?',
+                html: `
+                    <div class="space-y-2 text-xs sm:text-sm leading-relaxed">
+                        <p class="font-semibold text-emerald-400">Sinh quyển có vai trò quan trọng đối với quá trình hình thành đất:</p>
+                        <ul class="list-disc list-inside pl-2 space-y-1.5">
+                            <li>Tham gia vào quá trình <span class="cloze-word">phá hủy đá (phong hóa sinh học)</span>.</li>
+                            <li>Cung cấp <span class="cloze-word">tàn tích sinh vật</span> để tạo <span class="cloze-word">chất hữu cơ</span> trong đất.</li>
+                            <li><span class="cloze-word">Điều hoà nhiệt độ</span> đất.</li>
+                            <li>Hạn chế quá trình <span class="cloze-word">xói mòn đất</span>.</li>
+                        </ul>
+                    </div>
+                `
+            },
+            {
+                id: 44, lesson: 'Bài 14',
+                question: 'Câu 44. Hãy so sánh sự khác nhau giữa lớp vỏ phong hóa và đất.',
+                html: `
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs sm:text-sm text-left border-collapse border border-slate-700">
+                            <thead>
+                                <tr class="bg-slate-800/90 text-sky-300">
+                                    <th class="border border-slate-700 p-3 w-1/5">Tiêu chí</th>
+                                    <th class="border border-slate-700 p-3 w-2/5 text-emerald-400">Đất (Thổ nhưỡng)</th>
+                                    <th class="border border-slate-700 p-3 w-2/5 text-amber-400">Lớp vỏ phong hóa</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-800">
+                                <tr>
+                                    <td class="border border-slate-700 p-3 font-bold">Khái niệm</td>
+                                    <td class="border border-slate-700 p-3">Là <span class="cloze-word">lớp vật chất mỏng</span> bao phủ bề mặt các lục địa và đảo.</td>
+                                    <td class="border border-slate-700 p-3">Là <span class="cloze-word">sản phẩm phong hóa của đá gốc</span>, phần trên cùng của vỏ Trái Đất.</td>
+                                </tr>
+                                <tr>
+                                    <td class="border border-slate-700 p-3 font-bold">Thành phần chính</td>
+                                    <td class="border border-slate-700 p-3"><span class="cloze-word">Chất khoáng, chất hữu cơ, không khí và nước</span>.</td>
+                                    <td class="border border-slate-700 p-3">Chủ yếu là <span class="cloze-word">vật liệu vụn bở, khoáng vật, đá bị phân hủy</span> (<span class="cloze-word">chưa có chất hữu cơ</span>).</td>
+                                </tr>
+                                <tr>
+                                    <td class="border border-slate-700 p-3 font-bold">Cấu trúc</td>
+                                    <td class="border border-slate-700 p-3">Gồm các tầng từ trên xuống: <span class="cloze-word">Tầng hữu cơ → Tầng tích tụ → Tầng đá mẹ</span>.</td>
+                                    <td class="border border-slate-700 p-3"><span class="cloze-word">Phân tầng theo chiều thẳng đứng</span>, từ trên xuống mức độ phong hóa giảm dần.</td>
+                                </tr>
+                                <tr>
+                                    <td class="border border-slate-700 p-3 font-bold">Đặc trưng cơ bản</td>
+                                    <td class="border border-slate-700 p-3"><span class="cloze-word">Độ phì</span> – khả năng cung cấp nước, chất dinh dưỡng và các yếu tố khác (nhiệt, khí) giúp thực vật sinh trưởng và phát triển.</td>
+                                    <td class="border border-slate-700 p-3">Có tính chất <span class="cloze-word">tơi xốp vụn bở nhưng không có độ phì</span>.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                `
+            },
+            {
+                id: 45, lesson: 'Bài 11',
+                question: 'Câu 45. Tại sao bảo vệ nguồn nước ngọt là yêu cầu cấp bách của tất cả các quốc gia trên thế giới hiện nay?',
+                html: `
+                    <div class="space-y-2 text-xs sm:text-sm leading-relaxed">
+                        <ul class="list-disc list-inside pl-2 space-y-1.5">
+                            <li>Lượng nước ngọt trong khí quyển và trên lục địa <span class="cloze-word">chiếm tỉ lệ rất nhỏ</span> nhưng <span class="cloze-word">giúp duy trì sự sống trên đất liền</span>.</li>
+                            <li>Các nguồn nước ngọt trên Trái Đất <span class="cloze-word">đang bị suy giảm</span> do nhiều nguyên nhân (con người <span class="cloze-word">khai thác quá mức, ô nhiễm, biến đổi khí hậu</span>,…).</li>
+                            <li class="font-semibold text-emerald-400">→ Bảo vệ nguồn nước ngọt là yêu cầu cấp thiết hiện nay của tất cả các quốc gia trên thế giới.</li>
+                        </ul>
+                    </div>
+                `
+            }
+        ];
+
+        // ==========================================
+        // 5. STATE MANAGEMENT & JSON SYNC ENGINE
+        // ==========================================
+        const STORAGE_KEY = 'geo10_ck1_2026_progress_v1';
+        let activeStageId = 1;
+        let completedStages = [];
+        let currentQuizList = [];
+        let userAnswers = {}; // { qId: { selected: index, isCorrect: bool } } hoặc cho TF: { qId: { a: bool, b: bool... } }
+        let calcResults = {}; // { cId: { userInput: string, isCorrect: bool } }
+        let lastUpdatedAt = null;
+        let quizFilter = 'all';
+        let clozeMode = false;
+
+        function loadProgressFromStorage() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    completedStages = Array.isArray(parsed.completedStages) ? parsed.completedStages : [];
+                    userAnswers = (parsed.userAnswers && typeof parsed.userAnswers === 'object') ? parsed.userAnswers : {};
+                    calcResults = (parsed.calcResults && typeof parsed.calcResults === 'object') ? parsed.calcResults : {};
+                    lastUpdatedAt = parsed.updatedAt || null;
+                }
+            } catch (e) {
+                console.error('Lỗi đọc localStorage:', e);
+            }
+        }
+
+        function saveProgressToStorage() {
+            lastUpdatedAt = new Date().toISOString();
+            const payload = buildProgressPayload();
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+        }
+
+        function buildProgressPayload() {
+            return {
+                app: 'DiaLi10_CK1_2026',
+                version: '1.0',
+                updatedAt: lastUpdatedAt || new Date().toISOString(),
+                summary: calculateProgressMetrics(),
+                completedStages: completedStages,
+                userAnswers: userAnswers,
+                calcResults: calcResults
+            };
+        }
+
+        function calculateProgressMetrics() {
+            const stagesDone = completedStages.length;
+            let quizCorrect = 0;
+            QUIZ_DATA.forEach(q => {
+                const ans = userAnswers[q.id];
+                if (!ans) return;
+                if (q.type === 'mcq' && ans.isCorrect) quizCorrect++;
+                if (q.type === 'tf' && q.items.every(it => ans[it.code] === it.ans)) quizCorrect++;
+            });
+
+            let calcCorrect = 0;
+            CALC_DATA.forEach(c => {
+                if (calcResults[c.id] && calcResults[c.id].isCorrect) calcCorrect++;
+            });
+
+            // Tổng trọng số: 5 chặng + 34 câu trắc nghiệm + 7 câu tính toán = 46 mục
+            const totalItems = STAGES_DATA.length + QUIZ_DATA.length + CALC_DATA.length;
+            const totalDone = stagesDone + quizCorrect + calcCorrect;
+            const percent = Math.round((totalDone / totalItems) * 100);
+
+            return {
+                percent,
+                stagesDone,
+                quizCorrect,
+                calcCorrect
+            };
+        }
+
+        // ==========================================
+        // 6. INITIALIZATION
+        // ==========================================
+        window.onload = () => {
+            loadProgressFromStorage();
+            initQuizState();
+            renderRoadmap();
+            updateQuizStats();
+            renderQuiz();
+            renderCalcQuestions();
+            renderEssays();
+            updateGlobalProgress();
+        };
+
+        function toggleTheme() {
+            const html = document.documentElement;
+            const icon = document.getElementById('theme-icon');
+            if (html.classList.contains('dark')) {
+                html.classList.remove('dark');
+                html.classList.add('light');
+                icon.className = 'fa-solid fa-moon text-slate-700';
+            } else {
+                html.classList.remove('light');
+                html.classList.add('dark');
+                icon.className = 'fa-solid fa-sun text-amber-400';
+            }
+        }
+
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            document.getElementById(`section-${tabId}`).classList.remove('hidden');
+
+            document.querySelectorAll('.nav-tab').forEach(btn => {
+                btn.className = 'nav-tab flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all text-slate-300 hover:bg-slate-800/60';
+            });
+            const activeBtn = document.getElementById(`tab-${tabId}`);
+            activeBtn.className = 'nav-tab active flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all bg-gradient-to-r from-emerald-500 to-sky-600 text-white shadow-md shadow-sky-500/20';
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-msg').textContent = msg;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 2800);
+        }
+
+        // ==========================================
+        // 7. ROADMAP RENDERING & PROGRESS
+        // ==========================================
+        function updateGlobalProgress() {
+            const m = calculateProgressMetrics();
+            document.getElementById('global-progress-text').textContent = `${m.percent}% (${m.stagesDone}/5 chặng • ${m.quizCorrect}/34 TN • ${m.calcCorrect}/7 TT)`;
+            document.getElementById('global-progress-bar').style.width = `${m.percent}%`;
+            document.getElementById('mobile-progress-text').textContent = `${m.percent}% (${m.stagesDone}/5 • ${m.quizCorrect}/34 • ${m.calcCorrect}/7)`;
+            document.getElementById('mobile-progress-bar').style.width = `${m.percent}%`;
+        }
+
+        function toggleStageComplete(stageId) {
+            if (completedStages.includes(stageId)) {
+                completedStages = completedStages.filter(id => id !== stageId);
+                showToast(`Đã bỏ đánh dấu hoàn thành Chặng ${stageId}`);
+            } else {
+                completedStages.push(stageId);
+                showToast(`Tuyệt vời! Bạn đã hoàn thành Chặng ${stageId}!`);
+            }
+            saveProgressToStorage();
+            updateGlobalProgress();
+            renderRoadmap();
+        }
+
+        function selectStage(id) {
+            activeStageId = id;
+            renderRoadmap();
+        }
+
+        function renderRoadmap() {
+            const grid = document.getElementById('stage-selector-grid');
+            grid.innerHTML = STAGES_DATA.map(st => {
+                const isDone = completedStages.includes(st.id);
+                const isActive = st.id === activeStageId;
+                return `
+                    <button onclick="selectStage(${st.id})" class="p-3.5 rounded-2xl text-left transition-all border relative overflow-hidden ${
+                        isActive 
+                        ? 'bg-gradient-to-br from-sky-500/20 to-emerald-500/20 border-sky-400 shadow-lg shadow-sky-500/10' 
+                        : 'glass border-slate-800 hover:border-slate-600'
+                    }">
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="text-[11px] font-bold tracking-wider uppercase ${isActive ? 'text-sky-400' : 'text-slate-400'}">${st.badge}</span>
+                            ${isDone ? '<i class="fa-solid fa-circle-check text-emerald-400 text-sm"></i>' : '<i class="fa-regular fa-circle text-slate-600 text-sm"></i>'}
+                        </div>
+                        <div class="font-display font-bold text-xs sm:text-sm line-clamp-2">${st.title}</div>
+                    </button>
+                `;
+            }).join('');
+
+            const stage = STAGES_DATA.find(s => s.id === activeStageId);
+            const isDone = completedStages.includes(stage.id);
+            const container = document.getElementById('stage-detail-container');
+
+            container.innerHTML = `
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-500 to-sky-600 flex items-center justify-center text-white text-xl shrink-0 shadow-lg">
+                            <i class="fa-solid ${stage.icon}"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider">${stage.badge}</span>
+                            <h3 class="font-display text-xl sm:text-2xl font-extrabold mt-0.5">${stage.title}</h3>
+                            <p class="text-sm text-slate-400 mt-1">${stage.summary}</p>
+                        </div>
+                    </div>
+
+                    <button onclick="toggleStageComplete(${stage.id})" class="px-5 py-3 rounded-2xl font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition shrink-0 ${
+                        isDone 
+                        ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40' 
+                        : 'bg-emerald-500 hover:bg-emerald-400 text-slate-950 shadow-lg shadow-emerald-500/25'
+                    }">
+                        <i class="fa-solid ${isDone ? 'fa-check-double' : 'fa-flag-checkered'}"></i>
+                        <span>${isDone ? 'Đã hoàn thành chặng này' : 'Đánh dấu hoàn thành chặng'}</span>
+                    </button>
+                </div>
+
+                <!-- Core Mindmap Nodes -->
+                <div class="mt-6">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-sky-400 mb-3 flex items-center gap-2">
+                        <i class="fa-solid fa-diagram-project"></i> Sơ Đồ Kiến Thức Cốt Lõi
+                    </h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        ${stage.mindmap.map(item => `
+                            <div class="p-4 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-sky-500/40 transition">
+                                <div class="font-bold text-sm text-emerald-400 mb-1 flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                                    ${item.label}
+                                </div>
+                                <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">${item.desc}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+
+                <!-- 3D Flip Flashcards -->
+                <div class="mt-8">
+                    <div class="flex items-center justify-between mb-3">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-amber-400 flex items-center gap-2">
+                            <i class="fa-solid fa-clone"></i> Thẻ Ghi Nhớ 3D (Bấm vào thẻ để lật đáp án)
+                        </h4>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        ${stage.flashcards.map((fc, idx) => `
+                            <div onclick="this.querySelector('.preserve-3d').classList.toggle('rotate-y-180')" class="perspective-1000 h-44 cursor-pointer group">
+                                <div class="preserve-3d relative w-full h-full">
+                                    <!-- Front -->
+                                    <div class="backface-hidden absolute inset-0 p-4 rounded-2xl bg-gradient-to-br from-slate-800/90 to-slate-900/90 border border-slate-700 group-hover:border-amber-400/50 flex flex-col justify-between">
+                                        <span class="text-[11px] font-bold text-amber-400 uppercase">Thẻ tự kiểm tra #${idx + 1}</span>
+                                        <p class="font-semibold text-xs sm:text-sm text-center leading-snug">${fc.front}</p>
+                                        <span class="text-[11px] text-slate-400 text-center"><i class="fa-solid fa-rotate mr-1"></i>Chạm để lật</span>
+                                    </div>
+                                    <!-- Back -->
+                                    <div class="backface-hidden rotate-y-180 absolute inset-0 p-4 rounded-2xl bg-gradient-to-br from-emerald-950/95 to-sky-950/95 border border-emerald-500/50 flex flex-col justify-between">
+                                        <span class="text-[11px] font-bold text-emerald-400 uppercase">Giải mã nhanh</span>
+                                        <p class="text-xs text-emerald-100 text-center whitespace-pre-line font-medium leading-relaxed">${fc.back}</p>
+                                        <span class="text-[11px] text-emerald-400/70 text-center">Chạm để quay lại</span>
+                                    </div>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+
+                <!-- Anti-Trap Tips -->
+                <div class="mt-8 p-4 sm:p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-shield-halved"></i> Mẹo Tránh Bẫy Đề Thi
+                    </h4>
+                    <ul class="space-y-1.5 text-xs sm:text-sm text-amber-100/90">
+                        ${stage.tips.map(t => `<li class="flex items-start gap-2"><i class="fa-solid fa-bolt text-amber-400 mt-1"></i><span>${t}</span></li>`).join('')}
+                    </ul>
+                </div>
+            `;
+        }
+
+        // ==========================================
+        // 8. QUIZ ENGINE (SHUFFLE & ANTI-ROTE)
+        // ==========================================
+        function initQuizState() {
+            currentQuizList = QUIZ_DATA.map(q => {
+                if (q.type === 'mcq') {
+                    return {
+                        ...q,
+                        displayOptions: q.options.map((text, idx) => ({ text, origIdx: idx }))
+                    };
+                }
+                return { ...q };
+            });
+        }
+
+        function shuffleArray(arr) {
+            const copy = [...arr];
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [copy[i], copy[j]] = [copy[j], copy[i]];
+            }
+            return copy;
+        }
+
+        function shuffleQuiz() {
+            const shuffledQuestions = shuffleArray(QUIZ_DATA).map(q => {
+                if (q.type === 'mcq') {
+                    const opts = q.options.map((text, idx) => ({ text, origIdx: idx }));
+                    return { ...q, displayOptions: shuffleArray(opts) };
+                }
+                return { ...q };
+            });
+            currentQuizList = shuffledQuestions;
+            renderQuiz();
+            showToast('Đã xáo trộn ngẫu nhiên thứ tự câu hỏi & vị trí đáp án!');
+        }
+
+        function resetQuiz() {
+            userAnswers = {};
+            saveProgressToStorage();
+            initQuizState();
+            updateQuizStats();
+            updateGlobalProgress();
+            renderQuiz();
+            showToast('Đã đặt lại phần trắc nghiệm!');
+        }
+
+        function setQuizFilter(filter) {
+            quizFilter = filter;
+            document.querySelectorAll('.quiz-filter-btn').forEach(btn => {
+                btn.className = 'quiz-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800/80 text-slate-300 hover:bg-slate-700';
+            });
+            const active = document.getElementById(`filter-${filter}`);
+            if (active) {
+                if (filter === 'wrong') {
+                    active.className = 'quiz-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-rose-500 text-white';
+                } else if (filter === 'tf') {
+                    active.className = 'quiz-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-500 text-slate-950';
+                } else {
+                    active.className = 'quiz-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-sky-500 text-white';
+                }
+            }
+            renderQuiz();
+        }
+
+        function selectMcqOption(qId, origIdx) {
+            if (userAnswers[qId]) return;
+            const q = QUIZ_DATA.find(item => item.id === qId);
+            userAnswers[qId] = {
+                selected: origIdx,
+                isCorrect: origIdx === q.answer
+            };
+            saveProgressToStorage();
+            updateQuizStats();
+            updateGlobalProgress();
+            renderQuiz();
+        }
+
+        function selectTfOption(qId, code, val) {
+            if (!userAnswers[qId]) userAnswers[qId] = {};
+            if (userAnswers[qId][code] !== undefined) return;
+            userAnswers[qId][code] = val;
+            saveProgressToStorage();
+            updateQuizStats();
+            updateGlobalProgress();
+            renderQuiz();
+        }
+
+        function updateQuizStats() {
+            let answeredCount = 0;
+            let correctCount = 0;
+            let wrongCount = 0;
+
+            QUIZ_DATA.forEach(q => {
+                const ans = userAnswers[q.id];
+                if (!ans) return;
+
+                if (q.type === 'mcq') {
+                    answeredCount++;
+                    if (ans.isCorrect) correctCount++;
+                    else wrongCount++;
+                } else if (q.type === 'tf') {
+                    const keys = Object.keys(ans);
+                    if (keys.length === 4) {
+                        answeredCount++;
+                        const allRight = q.items.every(it => ans[it.code] === it.ans);
+                        if (allRight) correctCount++;
+                        else wrongCount++;
+                    } else if (keys.length > 0) {
+                        const hasAnyWrong = q.items.some(it => ans[it.code] !== undefined && ans[it.code] !== it.ans);
+                        if (hasAnyWrong) wrongCount++;
+                    }
+                }
+            });
+
+            document.getElementById('stat-answered').textContent = `${answeredCount}/34`;
+            document.getElementById('stat-correct').textContent = `${correctCount}`;
+            document.getElementById('wrong-count-badge').textContent = wrongCount;
+        }
+
+        function renderQuiz() {
+            const container = document.getElementById('quiz-container');
+            const letters = ['A', 'B', 'C', 'D'];
+
+            const filtered = currentQuizList.filter(q => {
+                if (quizFilter === 'mcq') return q.type === 'mcq';
+                if (quizFilter === 'tf') return q.type === 'tf';
+                if (['Bài 9', 'Bài 11', 'Bài 12', 'Bài 14', 'Bài 15'].includes(quizFilter)) {
+                    return q.lesson === quizFilter;
+                }
+                if (quizFilter === 'wrong') {
+                    const ans = userAnswers[q.id];
+                    if (!ans) return false;
+                    if (q.type === 'mcq') return !ans.isCorrect;
+                    if (q.type === 'tf') {
+                        return q.items.some(it => ans[it.code] !== undefined && ans[it.code] !== it.ans);
+                    }
+                }
+                return true;
+            });
+
+            if (filtered.length === 0) {
+                container.innerHTML = `
+                    <div class="glass rounded-3xl p-10 text-center">
+                        <i class="fa-solid fa-face-smile-beam text-4xl text-emerald-400 mb-3"></i>
+                        <p class="font-bold text-base">Không có câu hỏi nào trong mục này!</p>
+                        <p class="text-xs text-slate-400 mt-1">Hãy chuyển sang bộ lọc "Tất cả" để tiếp tục luyện tập.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = filtered.map((q) => {
+                if (q.type === 'mcq') {
+                    const ans = userAnswers[q.id];
+                    return `
+                        <div class="glass rounded-3xl p-5 sm:p-6 border ${ans ? (ans.isCorrect ? 'border-emerald-500/40' : 'border-rose-500/40') : 'border-slate-800'} transition">
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-sky-500/15 text-sky-400 border border-sky-500/30">
+                                    Câu ${q.id} • ${q.lesson}
+                                </span>
+                                ${ans ? (ans.isCorrect 
+                                    ? '<span class="text-xs font-bold text-emerald-400"><i class="fa-solid fa-circle-check mr-1"></i>Chính xác</span>' 
+                                    : '<span class="text-xs font-bold text-rose-400"><i class="fa-solid fa-circle-xmark mr-1"></i>Chưa đúng</span>') : ''}
+                            </div>
+
+                            <h3 class="font-semibold text-sm sm:text-base mb-4 leading-relaxed">${q.q}</h3>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                ${q.displayOptions.map((opt, optIdx) => {
+                                    let btnStyle = 'bg-slate-900/70 hover:bg-slate-800 border-slate-700/80 text-slate-200';
+                                    if (ans) {
+                                        if (opt.origIdx === q.answer) {
+                                            btnStyle = 'bg-emerald-500/20 border-emerald-500 text-emerald-300 font-semibold';
+                                        } else if (opt.origIdx === ans.selected && !ans.isCorrect) {
+                                            btnStyle = 'bg-rose-500/20 border-rose-500 text-rose-300';
+                                        } else {
+                                            btnStyle = 'bg-slate-900/40 border-slate-800 text-slate-500 opacity-60';
+                                        }
+                                    }
+                                    return `
+                                        <button onclick="selectMcqOption(${q.id}, ${opt.origIdx})" ${ans ? 'disabled' : ''} class="p-3.5 rounded-2xl border text-left text-xs sm:text-sm flex items-start gap-3 transition ${btnStyle}">
+                                            <span class="w-6 h-6 rounded-lg bg-slate-800 flex items-center justify-center font-bold text-xs shrink-0">${letters[optIdx]}</span>
+                                            <span class="pt-0.5">${opt.text}</span>
+                                        </button>
+                                    `;
+                                }).join('')}
+                            </div>
+
+                            ${ans ? `
+                                <div class="mt-4 p-3.5 rounded-2xl bg-sky-950/50 border border-sky-500/30 text-xs sm:text-sm text-sky-200 flex items-start gap-2.5">
+                                    <i class="fa-solid fa-lightbulb text-amber-400 mt-0.5"></i>
+                                    <div><strong class="text-amber-300">Giải thích:</strong> ${q.exp}</div>
+                                </div>
+                            ` : ''}
+                        </div>
+                    `;
+                } else {
+                    const ansObj = userAnswers[q.id] || {};
+                    return `
+                        <div class="glass rounded-3xl p-5 sm:p-6 border border-amber-500/30">
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-amber-500/15 text-amber-400 border border-amber-500/30">
+                                    Câu ${q.id} (Đúng / Sai) • ${q.lesson}
+                                </span>
+                            </div>
+                            <p class="text-sm sm:text-base font-medium mb-4 leading-relaxed">${q.q}</p>
+                            <div class="space-y-3">
+                                ${q.items.map(item => {
+                                    const userChoice = ansObj[item.code];
+                                    const isAnswered = userChoice !== undefined;
+                                    const isRight = userChoice === item.ans;
+
+                                    return `
+                                        <div class="p-3.5 rounded-2xl bg-slate-900/70 border ${isAnswered ? (isRight ? 'border-emerald-500/50' : 'border-rose-500/50') : 'border-slate-800'}">
+                                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                                                <div class="text-xs sm:text-sm">
+                                                    <strong class="text-sky-400 mr-1">${item.code})</strong> ${item.text}
+                                                </div>
+                                                <div class="flex items-center gap-2 shrink-0">
+                                                    <button onclick="selectTfOption(${q.id}, '${item.code}', true)" ${isAnswered ? 'disabled' : ''} class="px-3.5 py-1.5 rounded-xl text-xs font-bold border transition ${
+                                                        isAnswered && item.ans === true 
+                                                        ? 'bg-emerald-500 text-slate-950 border-emerald-400' 
+                                                        : (isAnswered && userChoice === true && !isRight ? 'bg-rose-500 text-white border-rose-400' : 'bg-slate-800 hover:bg-slate-700 border-slate-700 text-slate-300')
+                                                    }">Đúng</button>
+                                                    <button onclick="selectTfOption(${q.id}, '${item.code}', false)" ${isAnswered ? 'disabled' : ''} class="px-3.5 py-1.5 rounded-xl text-xs font-bold border transition ${
+                                                        isAnswered && item.ans === false 
+                                                        ? 'bg-emerald-500 text-slate-950 border-emerald-400' 
+                                                        : (isAnswered && userChoice === false && !isRight ? 'bg-rose-500 text-white border-rose-400' : 'bg-slate-800 hover:bg-slate-700 border-slate-700 text-slate-300')
+                                                    }">Sai</button>
+                                                </div>
+                                            </div>
+                                            ${isAnswered ? `
+                                                <div class="mt-2.5 pt-2 border-t border-slate-800 text-xs ${isRight ? 'text-emerald-400' : 'text-rose-300'}">
+                                                    <i class="fa-solid ${isRight ? 'fa-check' : 'fa-xmark'} mr-1"></i> ${item.exp}
+                                                </div>
+                                            ` : ''}
+                                        </div>
+                                    `;
+                                }).join('')}
+                            </div>
+                        </div>
+                    `;
+                }
+            }).join('');
+        }
+
+        // ==========================================
+        // 9. CALCULATION LAB (CÂU 35 - 41 & TOOLS)
+        // ==========================================
+        function renderCalcQuestions() {
+            const container = document.getElementById('calc-questions-list');
+            container.innerHTML = CALC_DATA.map(c => {
+                const saved = calcResults[c.id];
+                const savedInput = saved ? saved.userInput : '';
+                const borderClass = saved ? (saved.isCorrect ? 'border-emerald-500/40' : 'border-rose-500/40') : 'border-slate-800';
+                const displayAns = String(c.answer).replace('.', ',');
+                return `
+                <div class="glass rounded-3xl p-5 sm:p-6 border ${borderClass}">
+                    <div class="flex items-center justify-between mb-2.5">
+                        <span class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+                            Câu ${c.id} • ${c.lesson}
+                        </span>
+                        ${saved ? (saved.isCorrect 
+                            ? '<span class="text-xs font-bold text-emerald-400"><i class="fa-solid fa-circle-check mr-1"></i>Đã giải đúng</span>' 
+                            : '<span class="text-xs font-bold text-rose-400"><i class="fa-solid fa-circle-xmark mr-1"></i>Chưa đúng</span>') : ''}
+                    </div>
+                    <div class="text-sm sm:text-base font-medium leading-relaxed mb-4">${c.question}</div>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <div class="relative flex-1 min-w-[180px] max-w-xs">
+                            <input type="text" id="calc-input-${c.id}" value="${savedInput}" placeholder="Nhập kết quả..." class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm font-bold focus:outline-none focus:border-emerald-400">
+                            <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-xs font-bold text-slate-400">${c.unit}</span>
+                        </div>
+                        <button onclick="checkCalc(${c.id})" class="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm transition">
+                            Kiểm tra
+                        </button>
+                        <button onclick="toggleCalcSolution(${c.id})" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold border border-slate-700 transition">
+                            Xem cách giải
+                        </button>
+                    </div>
+
+                    <div id="calc-feedback-${c.id}" class="mt-3 ${saved ? '' : 'hidden'}">
+                        ${saved ? (saved.isCorrect 
+                            ? `<span class="text-xs sm:text-sm font-bold text-emerald-400"><i class="fa-solid fa-circle-check mr-1"></i>Chính xác tuyệt đối! Kết quả là ${displayAns} ${c.unit}.</span>` 
+                            : `<span class="text-xs sm:text-sm font-bold text-rose-400"><i class="fa-solid fa-circle-xmark mr-1"></i>Chưa khớp! Đáp án chuẩn là ${displayAns} ${c.unit}. Hãy xem các bước giải bên dưới nhé.</span>`) : ''}
+                    </div>
+                    <div id="calc-steps-${c.id}" class="mt-3 p-4 rounded-2xl bg-slate-900/80 border border-sky-500/30 ${saved ? '' : 'hidden'}">
+                        <div class="text-xs font-bold text-sky-400 uppercase mb-1.5"><i class="fa-solid fa-stairs mr-1"></i> Hướng dẫn giải chi tiết (Đáp án: ${displayAns} ${c.unit})</div>
+                        <ul class="space-y-1 text-xs sm:text-sm text-slate-300 list-disc list-inside">
+                            ${c.steps.map(s => `<li>${s}</li>`).join('')}
+                        </ul>
+                    </div>
+                </div>
+            `}).join('');
+        }
+
+        function checkCalc(id) {
+            const item = CALC_DATA.find(c => c.id === id);
+            const rawStr = document.getElementById(`calc-input-${id}`).value.trim();
+            const rawVal = rawStr.replace(',', '.');
+            const num = parseFloat(rawVal);
+            const fb = document.getElementById(`calc-feedback-${id}`);
+            const stepsBox = document.getElementById(`calc-steps-${id}`);
+
+            fb.classList.remove('hidden');
+            stepsBox.classList.remove('hidden');
+
+            if (isNaN(num)) {
+                fb.innerHTML = `<span class="text-xs font-bold text-amber-400"><i class="fa-solid fa-circle-exclamation mr-1"></i>Vui lòng nhập một con số hợp lệ!</span>`;
+                return;
+            }
+
+            const isRight = Math.abs(num - item.answer) <= item.tolerance;
+            calcResults[id] = {
+                userInput: rawStr,
+                isCorrect: isRight
+            };
+            saveProgressToStorage();
+            updateGlobalProgress();
+            renderCalcQuestions();
+        }
+
+        function toggleCalcSolution(id) {
+            document.getElementById(`calc-steps-${id}`).classList.toggle('hidden');
+        }
+
+        // Formula Tools
+        function runTempTool() {
+            const h1 = parseFloat(document.getElementById('tool-h1').value) || 0;
+            const t1 = parseFloat(document.getElementById('tool-t1').value) || 0;
+            const h2 = parseFloat(document.getElementById('tool-h2').value) || 0;
+            const diffH = h2 - h1;
+            const diffT = (diffH / 100) * 0.6;
+            const t2 = t1 - diffT;
+            document.getElementById('tool-temp-res').innerHTML = `Chênh lệch độ cao: ${diffH}m → Giảm ${diffT.toFixed(1)}°C → Nhiệt độ tại ${h2}m = <strong>${t2.toFixed(1)}°C</strong> (làm tròn: ${Math.round(t2)}°C)`;
+        }
+
+        function runAmpTool() {
+            const maxT = parseFloat(document.getElementById('tool-part').value) || 0;
+            const minT = parseFloat(document.getElementById('tool-total').value) || 0;
+            const amp = maxT - minT;
+            document.getElementById('tool-ratio-res').innerHTML = `Biên độ nhiệt = ${maxT} − ${minT} = <strong>${amp.toFixed(1)}°C</strong> (làm tròn: ${Math.round(amp)}°C)`;
+        }
+
+        function runRatioTool() {
+            const part = parseFloat(document.getElementById('tool-part').value) || 0;
+            const total = parseFloat(document.getElementById('tool-total').value) || 1;
+            const pct = (part / total) * 100;
+            document.getElementById('tool-ratio-res').innerHTML = `Tỉ trọng = (${part} / ${total}) × 100 = <strong>${pct.toFixed(1)}%</strong>`;
+        }
+
+        function runSalinityTool() {
+            const sal = parseFloat(document.getElementById('tool-salinity').value) || 0;
+            const liters = parseFloat(document.getElementById('tool-liters').value) || 0;
+            const grams = sal * liters;
+            document.getElementById('tool-salinity-res').innerHTML = `Lượng muối = ${sal} × ${liters} = <strong>${grams.toFixed(1)}g</strong> (làm tròn: ${Math.round(grams)}g)`;
+        }
+
+        // ==========================================
+        // 10. ESSAY ACTIVE RECALL (CÂU 42 - 45)
+        // ==========================================
+        function renderEssays() {
+            const container = document.getElementById('essay-container');
+            container.innerHTML = ESSAY_DATA.map(e => `
+                <div class="glass rounded-3xl p-5 sm:p-7 border border-slate-800 ${clozeMode ? 'cloze-hidden' : ''}">
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span class="px-3 py-1 rounded-lg text-xs font-bold bg-amber-500/15 text-amber-400 border border-amber-500/30">
+                            Tự luận • ${e.lesson}
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-base sm:text-lg text-sky-300 mb-4">${e.question}</h3>
+                    <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/70 border border-slate-800/90" onclick="handleClozeClick(event)">
+                        ${e.html}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleClozeMode() {
+            clozeMode = !clozeMode;
+            const btn = document.getElementById('cloze-toggle-btn');
+            const icon = document.getElementById('cloze-icon');
+            const text = document.getElementById('cloze-btn-text');
+
+            if (clozeMode) {
+                icon.className = 'fa-solid fa-eye';
+                text.textContent = 'Hiện toàn bộ từ khóa';
+                btn.className = 'px-5 py-3 rounded-2xl bg-emerald-500 text-slate-950 font-bold text-xs sm:text-sm flex items-center gap-2 shadow-lg shadow-emerald-500/25 transition whitespace-nowrap';
+                showToast('Đã ẩn các từ khóa trọng tâm! Bấm vào từng ô mờ để kiểm tra trí nhớ.');
+            } else {
+                icon.className = 'fa-solid fa-eye-slash';
+                text.textContent = 'Bật chế độ Che từ khóa tự nhẩm';
+                btn.className = 'px-5 py-3 rounded-2xl bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 font-bold text-xs sm:text-sm flex items-center gap-2 shadow-lg shadow-amber-500/25 transition whitespace-nowrap';
+            }
+            renderEssays();
+        }
+
+        function handleClozeClick(e) {
+            if (e.target.classList.contains('cloze-word')) {
+                e.target.classList.toggle('revealed');
+            }
+        }
+
+        // ==========================================
+        // 11. JSON SYNC MODAL (EXPORT / IMPORT / RESET)
+        // ==========================================
+        function openSyncModal() {
+            const modal = document.getElementById('sync-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            refreshSyncModalUI();
+        }
+
+        function closeSyncModal() {
+            const modal = document.getElementById('sync-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            cancelResetConfirm();
+            document.getElementById('import-status-msg').classList.add('hidden');
+        }
+
+        function refreshSyncModalUI() {
+            const m = calculateProgressMetrics();
+            document.getElementById('sync-stat-stages').textContent = `${m.stagesDone}/5`;
+            document.getElementById('sync-stat-quiz').textContent = `${m.quizCorrect}/34`;
+            document.getElementById('sync-stat-calc').textContent = `${m.calcCorrect}/7`;
+
+            if (lastUpdatedAt) {
+                const d = new Date(lastUpdatedAt);
+                document.getElementById('sync-last-updated').textContent = `Cập nhật gần nhất: ${d.toLocaleTimeString('vi-VN')} - ${d.toLocaleDateString('vi-VN')}`;
+            } else {
+                document.getElementById('sync-last-updated').textContent = 'Cập nhật gần nhất: Chưa lưu thay đổi nào';
+            }
+
+            const payload = buildProgressPayload();
+            document.getElementById('export-json-preview').value = JSON.stringify(payload, null, 2);
+        }
+
+        function exportProgressFile() {
+            const payload = buildProgressPayload();
+            const jsonStr = JSON.stringify(payload, null, 2);
+            const blob = new Blob([jsonStr], { type: 'application/json;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+
+            const now = new Date();
+            const yyyy = now.getFullYear();
+            const mm = String(now.getMonth() + 1).padStart(2, '0');
+            const dd = String(now.getDate()).padStart(2, '0');
+            const fileName = `tien-trinh-dia-10-${yyyy}-${mm}-${dd}.json`;
+
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = fileName;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+
+            showToast(`Đã tải xuống tệp ${fileName}!`);
+        }
+
+        function copyJsonToClipboard() {
+            const textarea = document.getElementById('export-json-preview');
+            textarea.select();
+            textarea.setSelectionRange(0, 99999);
+            try {
+                document.execCommand('copy');
+                showToast('Đã sao chép mã JSON vào bộ nhớ tạm (Clipboard)!');
+            } catch (err) {
+                showToast('Không thể tự động sao chép, bạn hãy chọn và copy thủ công nhé.');
+            }
+        }
+
+        function handleImportFile(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const content = e.target.result;
+                document.getElementById('import-json-input').value = content;
+                applyImportedJson(content);
+            };
+            reader.onerror = function() {
+                setImportStatus('Lỗi: Không thể đọc tệp đã chọn.', false);
+            };
+            reader.readAsText(file);
+            event.target.value = '';
+        }
+
+        function importFromTextarea() {
+            const raw = document.getElementById('import-json-input').value.trim();
+            if (!raw) {
+                setImportStatus('Vui lòng chọn file .json hoặc dán mã JSON vào ô trống trước!', false);
+                return;
+            }
+            applyImportedJson(raw);
+        }
+
+        function setImportStatus(msg, isSuccess) {
+            const el = document.getElementById('import-status-msg');
+            el.classList.remove('hidden', 'text-emerald-400', 'text-rose-400');
+            el.classList.add(isSuccess ? 'text-emerald-400' : 'text-rose-400', 'font-semibold');
+            el.innerHTML = `<i class="fa-solid ${isSuccess ? 'fa-circle-check' : 'fa-circle-exclamation'} mr-1"></i> ${msg}`;
+        }
+
+        function applyImportedJson(rawJsonString) {
+            try {
+                const parsed = JSON.parse(rawJsonString);
+                if (!parsed || typeof parsed !== 'object') {
+                    throw new Error('Dữ liệu không phải đối tượng JSON hợp lệ.');
+                }
+                if (parsed.app !== 'DiaLi10_CK1_2026' && !Array.isArray(parsed.completedStages) && !parsed.userAnswers) {
+                    throw new Error('Tệp JSON không đúng định dạng tiến trình Địa lí 10.');
+                }
+
+                completedStages = Array.isArray(parsed.completedStages)
+                    ? parsed.completedStages.filter(id => [1, 2, 3, 4, 5].includes(id))
+                    : [];
+                userAnswers = (parsed.userAnswers && typeof parsed.userAnswers === 'object')
+                    ? parsed.userAnswers
+                    : {};
+                calcResults = (parsed.calcResults && typeof parsed.calcResults === 'object')
+                    ? parsed.calcResults
+                    : {};
+                lastUpdatedAt = parsed.updatedAt || new Date().toISOString();
+
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(buildProgressPayload()));
+
+                renderRoadmap();
+                updateQuizStats();
+                renderQuiz();
+                renderCalcQuestions();
+                updateGlobalProgress();
+                refreshSyncModalUI();
+
+                setImportStatus('Khôi phục tiến trình thành công! Toàn bộ giao diện đã được đồng bộ.', true);
+                showToast('Đã đồng bộ dữ liệu học tập thành công!');
+            } catch (err) {
+                setImportStatus(`Dữ liệu JSON không hợp lệ: ${err.message}`, false);
+            }
+        }
+
+        function askResetConfirm() {
+            document.getElementById('btn-ask-reset').classList.add('hidden');
+            document.getElementById('reset-confirm-actions').classList.remove('hidden');
+            document.getElementById('reset-confirm-actions').classList.add('flex');
+        }
+
+        function cancelResetConfirm() {
+            document.getElementById('btn-ask-reset').classList.remove('hidden');
+            document.getElementById('reset-confirm-actions').classList.add('hidden');
+            document.getElementById('reset-confirm-actions').classList.remove('flex');
+        }
+
+        function confirmFullReset() {
+            completedStages = [];
+            userAnswers = {};
+            calcResults = {};
+            lastUpdatedAt = null;
+            localStorage.removeItem(STORAGE_KEY);
+
+            initQuizState();
+            renderRoadmap();
+            updateQuizStats();
+            renderQuiz();
+            renderCalcQuestions();
+            updateGlobalProgress();
+            refreshSyncModalUI();
+            cancelResetConfirm();
+
+            showToast('Đã xóa toàn bộ tiến trình học tập!');
+        }
+    </script>
+</body>
+</html>
